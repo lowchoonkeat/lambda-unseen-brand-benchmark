@@ -1,0 +1,4 @@
+threshold,pairs,cross_brand_pairs,ads_with_cross_fold_duplicate_plain,groups,largest_group_ads
+0.98,14,2,0.0014672168729940394,261,121
+0.95,16,2,0.0014672168729940394,261,121
+0.9,25,2,0.0014672168729940394,261,121

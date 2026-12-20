@@ -1,0 +1,9 @@
+id,value,ci_low,ci_high,population,split,metric,aggregation,seeds,source,script
+A3.icc.ANOVA (method of moments),0.45956833536925795,0.38634924915725694,0.5206507606774088,"2181 ads, 263 brands (industry = CLIP zero-shot label, 10 classes)",none,ICC(1),ANOVA (method of moments),,results/icc.csv,icc.py
+A3.icc.ML random intercept,0.4664012778660505,,,"2181 ads, 263 brands (industry = CLIP zero-shot label, 10 classes)",none,ICC(1),ML random intercept,,results/icc.csv,icc.py
+A3.icc.REML random intercept,0.4676613293113446,,,"2181 ads, 263 brands (industry = CLIP zero-shot label, 10 classes)",none,ICC(1),REML random intercept,,results/icc.csv,icc.py
+A3.icc.REML random intercept + industry fixed effects,0.4573429609698701,,,"2181 ads, 263 brands (industry = CLIP zero-shot label, 10 classes)",none,ICC(1),REML random intercept + industry fixed effects,,results/icc.csv,icc.py
+A3.icc.ANOVA on industry-demeaned recall (ad-level industry),0.3801563631799739,,,"2181 ads, 263 brands (industry = CLIP zero-shot label, 10 classes)",none,ICC(1),ANOVA on industry-demeaned recall (ad-level industry),,results/icc.csv,icc.py
+A3.icc.ANOVA on industry-demeaned recall (brand-level industry),0.3953029783834089,,,"2181 ads, 263 brands (industry = CLIP zero-shot label, 10 classes)",none,ICC(1),ANOVA on industry-demeaned recall (brand-level industry),,results/icc.csv,icc.py
+A3.icc.ANOVA official train only,0.4608065548169357,,,"2181 ads, 263 brands (industry = CLIP zero-shot label, 10 classes)",none,ICC(1),ANOVA official train only,,results/icc.csv,icc.py
+A3.icc.industry alone: eta2 on ad-level industry,0.0755300323959784,,,"2181 ads, 263 brands (industry = CLIP zero-shot label, 10 classes)",none,ICC(1),industry alone: eta2 on ad-level industry,,results/icc.csv,icc.py

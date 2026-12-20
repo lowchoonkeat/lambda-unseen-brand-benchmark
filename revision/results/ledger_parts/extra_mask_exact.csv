@@ -1,0 +1,11 @@
+id,value,ci_low,ci_high,population,split,metric,aggregation,seeds,source,script
+extra_mask_exact.Text.pooled,0.3010909405072303,0.2241193868916122,0.3613330025688427,all 2181 ads,plain,Spearman,"pooled, mean over seeds",1001-1020,results/extra_mask_exact.csv,analyze_models.py
+extra_mask_exact.Text.foldmean,0.302803172401846,,,all 2181 ads,plain,Spearman,"mean of 5 fold rho, over seeds",1001-1020,results/extra_mask_exact.csv,analyze_models.py
+extra_mask_exact.Text.between,0.542694626371666,0.43154709099120625,0.6409667142531138,128 brands >=5 ads,plain,Spearman of brand means,"pooled, mean over seeds",1001-1020,results/extra_mask_exact.csv,analyze_models.py
+extra_mask_exact.Text.within,0.021194993245128357,-0.01917411538223521,0.05885460441097281,brands >=5 ads,plain,weighted within-brand Spearman,perm p=0.1682; null p97.5=0.0427,1001-1020,results/extra_mask_exact.csv,analyze_models.py
+extra_mask_exact.Text.minus_Text+Visual,-0.05667127145103634,-0.08531030769708416,-0.018446587930515408,all 2181 ads,plain,Spearman difference,paired brand bootstrap; p=0.0080; Holm=0.0160,1001-1020,results/extra_mask_exact.csv,analyze_models.py
+extra_mask_exact.Text+Visual.pooled,0.3576873033454684,0.2591224164846462,0.42933291251346256,all 2181 ads,plain,Spearman,"pooled, mean over seeds",1001-1020,results/extra_mask_exact.csv,analyze_models.py
+extra_mask_exact.Text+Visual.foldmean,0.3463463580393268,,,all 2181 ads,plain,Spearman,"mean of 5 fold rho, over seeds",1001-1020,results/extra_mask_exact.csv,analyze_models.py
+extra_mask_exact.Text+Visual.between,0.5622994652429434,0.44473151399888433,0.6616693031874391,128 brands >=5 ads,plain,Spearman of brand means,"pooled, mean over seeds",1001-1020,results/extra_mask_exact.csv,analyze_models.py
+extra_mask_exact.Text+Visual.within,-0.00464082258932738,-0.051366154140396234,0.0392082260077243,brands >=5 ads,plain,weighted within-brand Spearman,perm p=0.5809; null p97.5=0.0432,1001-1020,results/extra_mask_exact.csv,analyze_models.py
+extra_mask_exact.Text+Visual.minus_Text+Visual,-7.490861279824124e-05,-0.002735166637624431,0.0027580736765902805,all 2181 ads,plain,Spearman difference,paired brand bootstrap; p=0.9835; Holm=0.9835,1001-1020,results/extra_mask_exact.csv,analyze_models.py

@@ -1,0 +1,3 @@
+id,value,ci_low,ci_high,population,split,metric,aggregation,seeds,source,script
+A3.within.n_models_tested,32.0,,,all 2181 ads,plain,Spearman,"pooled, mean over seeds",1001-1020,results/within_multiplicity.csv,within_multiplicity.py
+A3.within.min_holm_p,0.37436256374362564,,,all 2181 ads,plain,Holm-adjusted one-sided permutation p,"smallest, model a7_strong.mpnet",1001-1020,results/within_multiplicity.csv,within_multiplicity.py

@@ -1,0 +1,11 @@
+id,value,ci_low,ci_high,population,split,metric,aggregation,seeds,source,script
+a7_finetune.CLIP-finetuned.pooled,0.36148586671020305,0.2673293904130546,0.42518785181382995,all 2181 ads,plain,Spearman,"pooled, mean over seeds",1001-1005,results/a7_finetune.csv,analyze_models.py
+a7_finetune.CLIP-finetuned.foldmean,0.3473856702332543,,,all 2181 ads,plain,Spearman,"mean of 5 fold rho, over seeds",1001-1005,results/a7_finetune.csv,analyze_models.py
+a7_finetune.CLIP-finetuned.between,0.5662612338114696,0.45214852640916164,0.6610055931279392,128 brands >=5 ads,plain,Spearman of brand means,"pooled, mean over seeds",1001-1005,results/a7_finetune.csv,analyze_models.py
+a7_finetune.CLIP-finetuned.within,0.006037700230486919,-0.04289474690061406,0.05499818361183365,brands >=5 ads,plain,weighted within-brand Spearman,perm p=0.3856; null p97.5=0.0430,1001-1005,results/a7_finetune.csv,analyze_models.py
+a7_finetune.CLIP-finetuned.minus_Text+Visual,-0.0073370203036906,-0.02426253331473083,0.010169980560841984,all 2181 ads,plain,Spearman difference,paired brand bootstrap; p=0.4068; Holm=0.4068,1001-1005,results/a7_finetune.csv,analyze_models.py
+a7_finetune.CLIP-frozen-init.pooled,0.35983505433330304,0.26253256417488385,0.4279806489017445,all 2181 ads,plain,Spearman,"pooled, mean over seeds",1001-1005,results/a7_finetune.csv,analyze_models.py
+a7_finetune.CLIP-frozen-init.foldmean,0.3442283479072651,,,all 2181 ads,plain,Spearman,"mean of 5 fold rho, over seeds",1001-1005,results/a7_finetune.csv,analyze_models.py
+a7_finetune.CLIP-frozen-init.between,0.5674629402345954,0.4547710947989801,0.6639590047996289,128 brands >=5 ads,plain,Spearman of brand means,"pooled, mean over seeds",1001-1005,results/a7_finetune.csv,analyze_models.py
+a7_finetune.CLIP-frozen-init.within,-0.006645524223924556,-0.05652976349084409,0.04290405307733532,brands >=5 ads,plain,weighted within-brand Spearman,perm p=0.6116; null p97.5=0.0438,1001-1005,results/a7_finetune.csv,analyze_models.py
+a7_finetune.CLIP-frozen-init.minus_Text+Visual,-0.008987832680590613,-0.0158796805504555,-0.002585318395476652,all 2181 ads,plain,Spearman difference,paired brand bootstrap; p=0.0070; Holm=0.0140,1001-1005,results/a7_finetune.csv,analyze_models.py

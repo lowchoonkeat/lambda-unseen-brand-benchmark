@@ -1,0 +1,27 @@
+id,value,ci_low,ci_high,population,split,metric,aggregation,seeds,source,script
+A9.probe.Majority class.top1,0.0658682634730539,,,"1837 ads, 128 brands (>=5)",5-fold grouped by youtube_id,top1 accuracy,C tuned on inner folds,deterministic,results/brand_probe.csv,diagnostics.py
+A9.probe.Majority class.balanced,0.0078125,,,"1837 ads, 128 brands (>=5)",5-fold grouped by youtube_id,balanced accuracy,C tuned on inner folds,deterministic,results/brand_probe.csv,diagnostics.py
+A9.probe.Visual CLIP.top1,0.7392487751769189,,,"1837 ads, 128 brands (>=5)",5-fold grouped by youtube_id,top1 accuracy,C tuned on inner folds,deterministic,results/brand_probe.csv,diagnostics.py
+A9.probe.Visual CLIP.top5,0.8916712030484486,,,"1837 ads, 128 brands (>=5)",5-fold grouped by youtube_id,top5 accuracy,C tuned on inner folds,deterministic,results/brand_probe.csv,diagnostics.py
+A9.probe.Visual CLIP.balanced,0.5749515810608107,,,"1837 ads, 128 brands (>=5)",5-fold grouped by youtube_id,balanced accuracy,C tuned on inner folds,deterministic,results/brand_probe.csv,diagnostics.py
+A9.probe.DINOv2.top1,0.5514425694066413,,,"1837 ads, 128 brands (>=5)",5-fold grouped by youtube_id,top1 accuracy,C tuned on inner folds,deterministic,results/brand_probe.csv,diagnostics.py
+A9.probe.DINOv2.top5,0.7550353837778987,,,"1837 ads, 128 brands (>=5)",5-fold grouped by youtube_id,top5 accuracy,C tuned on inner folds,deterministic,results/brand_probe.csv,diagnostics.py
+A9.probe.DINOv2.balanced,0.3759194255389522,,,"1837 ads, 128 brands (>=5)",5-fold grouped by youtube_id,balanced accuracy,C tuned on inner folds,deterministic,results/brand_probe.csv,diagnostics.py
+A9.probe.VideoMAE.top1,0.45073489384866633,,,"1837 ads, 128 brands (>=5)",5-fold grouped by youtube_id,top1 accuracy,C tuned on inner folds,deterministic,results/brand_probe.csv,diagnostics.py
+A9.probe.VideoMAE.top5,0.6619488296135003,,,"1837 ads, 128 brands (>=5)",5-fold grouped by youtube_id,top5 accuracy,C tuned on inner folds,deterministic,results/brand_probe.csv,diagnostics.py
+A9.probe.VideoMAE.balanced,0.27822061066569626,,,"1837 ads, 128 brands (>=5)",5-fold grouped by youtube_id,balanced accuracy,C tuned on inner folds,deterministic,results/brand_probe.csv,diagnostics.py
+A9.probe.CLAP audio.top1,0.2689167120304845,,,"1837 ads, 128 brands (>=5)",5-fold grouped by youtube_id,top1 accuracy,C tuned on inner folds,deterministic,results/brand_probe.csv,diagnostics.py
+A9.probe.CLAP audio.top5,0.46706586826347307,,,"1837 ads, 128 brands (>=5)",5-fold grouped by youtube_id,top5 accuracy,C tuned on inner folds,deterministic,results/brand_probe.csv,diagnostics.py
+A9.probe.CLAP audio.balanced,0.1586899501673058,,,"1837 ads, 128 brands (>=5)",5-fold grouped by youtube_id,balanced accuracy,C tuned on inner folds,deterministic,results/brand_probe.csv,diagnostics.py
+A9.probe.Text raw (TF-IDF).top1,0.6973326075122482,,,"1837 ads, 128 brands (>=5)",5-fold grouped by youtube_id,top1 accuracy,C tuned on inner folds,deterministic,results/brand_probe.csv,diagnostics.py
+A9.probe.Text raw (TF-IDF).top5,0.8606423516603158,,,"1837 ads, 128 brands (>=5)",5-fold grouped by youtube_id,top5 accuracy,C tuned on inner folds,deterministic,results/brand_probe.csv,diagnostics.py
+A9.probe.Text raw (TF-IDF).balanced,0.4940609858057915,,,"1837 ads, 128 brands (>=5)",5-fold grouped by youtube_id,balanced accuracy,C tuned on inner folds,deterministic,results/brand_probe.csv,diagnostics.py
+A9.probe.Text masked (TF-IDF).top1,0.568317909635275,,,"1837 ads, 128 brands (>=5)",5-fold grouped by youtube_id,top1 accuracy,C tuned on inner folds,deterministic,results/brand_probe.csv,diagnostics.py
+A9.probe.Text masked (TF-IDF).top5,0.7642896026129559,,,"1837 ads, 128 brands (>=5)",5-fold grouped by youtube_id,top5 accuracy,C tuned on inner folds,deterministic,results/brand_probe.csv,diagnostics.py
+A9.probe.Text masked (TF-IDF).balanced,0.3426654018802512,,,"1837 ads, 128 brands (>=5)",5-fold grouped by youtube_id,balanced accuracy,C tuned on inner folds,deterministic,results/brand_probe.csv,diagnostics.py
+A9.probe.mpnet raw.top1,0.7583015786608601,,,"1837 ads, 128 brands (>=5)",5-fold grouped by youtube_id,top1 accuracy,C tuned on inner folds,deterministic,results/brand_probe.csv,diagnostics.py
+A9.probe.mpnet raw.top5,0.9080021774632553,,,"1837 ads, 128 brands (>=5)",5-fold grouped by youtube_id,top5 accuracy,C tuned on inner folds,deterministic,results/brand_probe.csv,diagnostics.py
+A9.probe.mpnet raw.balanced,0.6306335524040646,,,"1837 ads, 128 brands (>=5)",5-fold grouped by youtube_id,balanced accuracy,C tuned on inner folds,deterministic,results/brand_probe.csv,diagnostics.py
+A9.probe.mpnet masked.top1,0.5824714207947741,,,"1837 ads, 128 brands (>=5)",5-fold grouped by youtube_id,top1 accuracy,C tuned on inner folds,deterministic,results/brand_probe.csv,diagnostics.py
+A9.probe.mpnet masked.top5,0.7996733805117039,,,"1837 ads, 128 brands (>=5)",5-fold grouped by youtube_id,top5 accuracy,C tuned on inner folds,deterministic,results/brand_probe.csv,diagnostics.py
+A9.probe.mpnet masked.balanced,0.39305853628622645,,,"1837 ads, 128 brands (>=5)",5-fold grouped by youtube_id,balanced accuracy,C tuned on inner folds,deterministic,results/brand_probe.csv,diagnostics.py

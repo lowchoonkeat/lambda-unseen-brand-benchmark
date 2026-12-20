@@ -1,0 +1,3 @@
+id,value,ci_low,ci_high,population,split,metric,aggregation,seeds,source,script
+A9.industry_prior.pooled,0.19343340245516255,0.09145597990078812,0.26777200590220734,all 2181 ads,plain,Spearman,"pooled, mean over seeds",1001-1020,results/industry_prior.csv,diagnostics.py
+A9.industry_prior.between,0.1619483855099347,0.0011224607098934782,0.31207804671573913,128 brands,plain,Spearman of brand means,"pooled, mean over seeds",1001-1020,results/industry_prior.csv,diagnostics.py

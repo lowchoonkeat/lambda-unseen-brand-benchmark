@@ -1,0 +1,31 @@
+id,value,ci_low,ci_high,population,split,metric,aggregation,seeds,source,script
+X.fact.raw_train_rows,1964.0,,,all 2181 ads,none,raw_train_rows,,,results/data_facts.csv,facts.py
+X.fact.raw_test_rows,219.0,,,all 2181 ads,none,raw_test_rows,,,results/data_facts.csv,facts.py
+X.fact.raw_total,2183.0,,,all 2181 ads,none,raw_total,,,results/data_facts.csv,facts.py
+X.fact.analysed_ads,2181.0,,,all 2181 ads,none,analysed_ads,,,results/data_facts.csv,facts.py
+X.fact.analysed_train,1962.0,,,all 2181 ads,none,analysed_train,,,results/data_facts.csv,facts.py
+X.fact.analysed_test,219.0,,,all 2181 ads,none,analysed_test,,,results/data_facts.csv,facts.py
+X.fact.brands,263.0,,,all 2181 ads,none,brands,,,results/data_facts.csv,facts.py
+X.fact.train_brands,261.0,,,all 2181 ads,none,train_brands,,,results/data_facts.csv,facts.py
+X.fact.test_brands,115.0,,,all 2181 ads,none,test_brands,,,results/data_facts.csv,facts.py
+X.fact.brands_ge5,128.0,,,all 2181 ads,none,brands_ge5,,,results/data_facts.csv,facts.py
+X.fact.ads_ge5,1837.0,,,all 2181 ads,none,ads_ge5,,,results/data_facts.csv,facts.py
+X.fact.brands_lt5,135.0,,,all 2181 ads,none,brands_lt5,,,results/data_facts.csv,facts.py
+X.fact.ads_lt5,344.0,,,all 2181 ads,none,ads_lt5,,,results/data_facts.csv,facts.py
+X.fact.largest_brand_ads,121.0,,,all 2181 ads,none,largest_brand_ads,,,results/data_facts.csv,facts.py
+X.fact.test_ads_shared_brand,217.0,,,all 2181 ads,none,test_ads_shared_brand,,,results/data_facts.csv,facts.py
+X.fact.test_share_shared_pct,99.08675799086758,,,all 2181 ads,none,test_share_shared_pct,,,results/data_facts.csv,facts.py
+X.fact.recall_mean,0.6110729023383769,,,all 2181 ads,none,recall_mean,,,results/data_facts.csv,facts.py
+X.fact.recall_sd,0.2799746789079328,,,all 2181 ads,none,recall_sd,,,results/data_facts.csv,facts.py
+X.fact.ceiling_pct,16.781292984869324,,,all 2181 ads,none,ceiling_pct,,,results/data_facts.csv,facts.py
+X.fact.lobo_80pct_train_rho,0.35281525993569735,,,all 2181 ads,none,lobo_80pct_train_rho,,,results/data_facts.csv,facts.py
+X.fact.lobo_80pct_mean_n_train,1739.3802281368821,,,all 2181 ads,none,lobo_80pct_mean_n_train,,,results/data_facts.csv,facts.py
+X.upper_headline.Text+Visual,0.13,,,brands>=5,plain,"upper bound, headline scenario",seed-averaged prediction; one-sided 2.5%,1001-1020,results/upper_bounds.csv,facts.py
+X.upper_headline.Visual,0.08,,,brands>=5,plain,"upper bound, headline scenario",seed-averaged prediction; one-sided 2.5%,1001-1020,results/upper_bounds.csv,facts.py
+X.upper_headline.Text,0.21,,,brands>=5,plain,"upper bound, headline scenario",seed-averaged prediction; one-sided 2.5%,1001-1020,results/upper_bounds.csv,facts.py
+X.upper_headline.AllBlocks,0.13,,,brands>=5,plain,"upper bound, headline scenario",seed-averaged prediction; one-sided 2.5%,1001-1020,results/upper_bounds.csv,facts.py
+X.upper_headline.Combined,0.14,,,brands>=5,plain,"upper bound, headline scenario",seed-averaged prediction; one-sided 2.5%,1001-1020,results/upper_bounds.csv,facts.py
+X.headline.mde_80,0.19,,,brands>=5,simulation,mde_80,min-denominator>=5 binomial scenario,,results/upper_bounds.csv,facts.py
+X.headline.power_at_0.10,0.3186,,,brands>=5,simulation,power_at_0.10,min-denominator>=5 binomial scenario,,results/upper_bounds.csv,facts.py
+X.headline.power_at_0.15,0.6173,,,brands>=5,simulation,power_at_0.15,min-denominator>=5 binomial scenario,,results/upper_bounds.csv,facts.py
+X.headline.null_threshold_p975,0.04782109707593918,,,brands>=5,simulation,null_threshold_p975,min-denominator>=5 binomial scenario,,results/upper_bounds.csv,facts.py

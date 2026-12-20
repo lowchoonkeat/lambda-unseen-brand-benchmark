@@ -1,0 +1,7 @@
+id,value,ci_low,ci_high,population,split,metric,aggregation,seeds,source,script
+X.splithalf.min_denominator_ge5,0.3685636520385742,0.32813939452171326,0.4083036482334137,all 2181 ads,simulation,implied split-half Spearman,mean and 2.5-97.5 percentiles of 2000 replicates,,results/split_half_implied.csv,split_half.py
+X.splithalf.fixed_6,0.39930832386016846,0.3610099256038666,0.43715131282806396,all 2181 ads,simulation,implied split-half Spearman,mean and 2.5-97.5 percentiles of 2000 replicates,,results/split_half_implied.csv,split_half.py
+X.splithalf.fixed_7,0.5050823092460632,0.4696637988090515,0.5390994548797607,all 2181 ads,simulation,implied split-half Spearman,mean and 2.5-97.5 percentiles of 2000 replicates,,results/split_half_implied.csv,split_half.py
+X.splithalf.fixed_10,0.6547625660896301,0.6264111995697021,0.6823141574859619,all 2181 ads,simulation,implied split-half Spearman,mean and 2.5-97.5 percentiles of 2000 replicates,,results/split_half_implied.csv,split_half.py
+X.splithalf.fixed_20,0.8268365263938904,0.8111547827720642,0.8415864706039429,all 2181 ads,simulation,implied split-half Spearman,mean and 2.5-97.5 percentiles of 2000 replicates,,results/split_half_implied.csv,split_half.py
+X.splithalf.mixed_imputed,0.4517880976200104,0.41204798221588135,0.48868465423583984,all 2181 ads,simulation,implied split-half Spearman,mean and 2.5-97.5 percentiles of 2000 replicates,,results/split_half_implied.csv,split_half.py

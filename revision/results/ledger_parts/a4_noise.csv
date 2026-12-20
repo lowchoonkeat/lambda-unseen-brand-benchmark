@@ -1,0 +1,18 @@
+id,value,ci_low,ci_high,population,split,metric,aggregation,seeds,source,script
+A4.info.n_unique_values,29.0,,,all 2181 ads,none,n_unique_values,,,results/measurement_info.json,psychometrics.py
+A4.info.var_obs,0.07838582082960009,,,all 2181 ads,none,var_obs,,,results/measurement_info.json,psychometrics.py
+A4.info.mean,0.6110729023383769,,,all 2181 ads,none,mean,,,results/measurement_info.json,psychometrics.py
+A4.info.msw_within,0.042623662669785095,,,all 2181 ads,none,msw_within,,,results/measurement_info.json,psychometrics.py
+A4.info.share_at_1,0.16781292984869325,,,all 2181 ads,none,share_at_1,,,results/measurement_info.json,psychometrics.py
+A4.info.n_at_1,366.0,,,all 2181 ads,none,n_at_1,,,results/measurement_info.json,psychometrics.py
+A4.info.n_at_0,86.0,,,all 2181 ads,none,n_at_0,,,results/measurement_info.json,psychometrics.py
+A4.info.count_not_6_or_7,298.0,,,all 2181 ads,none,count_not_6_or_7,,,results/measurement_info.json,psychometrics.py
+A4.info.values_not_6_or_7,16.0,,,all 2181 ads,none,values_not_6_or_7,,,results/measurement_info.json,psychometrics.py
+A4.range.noise_share_total.binomial_d1,0.35804817875338063,0.1069453551748152,0.40639234966429805,all 2181 ads,none,"noise_share_total (value=median, interval=min..max)",moment decomposition across scenarios,,results/noise_scenarios.csv,psychometrics.py
+A4.range.noise_share_total.all_n_and_design_effects,0.28994355198466404,0.05210158329029459,0.6773205827738298,all 2181 ads,none,"noise_share_total (value=median, interval=min..max)",moment decomposition across scenarios,,results/noise_scenarios.csv,psychometrics.py
+A4.range.noise_share_within.binomial_d1,0.6584582044382209,0.19667477931767507,0.7473641614071658,all 2181 ads,none,"noise_share_within (value=median, interval=min..max)",moment decomposition across scenarios,,results/noise_scenarios.csv,psychometrics.py
+A4.range.noise_share_within.all_n_and_design_effects,0.5332123495027252,0.09581591812912375,1.2456069356786093,all 2181 ads,none,"noise_share_within (value=median, interval=min..max)",moment decomposition across scenarios,,results/noise_scenarios.csv,psychometrics.py
+A4.range.pearson_ceiling_total.binomial_d1,0.8011275817158772,0.770459376174826,0.9450156849625221,all 2181 ads,none,"pearson_ceiling_total (value=median, interval=min..max)",moment decomposition across scenarios,,results/noise_scenarios.csv,psychometrics.py
+A4.range.pearson_ceiling_total.all_n_and_design_effects,0.8426484487027289,0.568048780674838,0.9736007481045326,all 2181 ads,none,"pearson_ceiling_total (value=median, interval=min..max)",moment decomposition across scenarios,,results/noise_scenarios.csv,psychometrics.py
+A4.range.pearson_ceiling_within.binomial_d1,0.5836169256580572,0.5026289273339073,0.896284118280763,all 2181 ads,none,"pearson_ceiling_within (value=median, interval=min..max)",moment decomposition across scenarios,,results/noise_scenarios.csv,psychometrics.py
+A4.range.pearson_ceiling_within.all_n_and_design_effects,0.6832184461478448,0.0,0.9508859457741903,all 2181 ads,none,"pearson_ceiling_within (value=median, interval=min..max)",moment decomposition across scenarios,,results/noise_scenarios.csv,psychometrics.py

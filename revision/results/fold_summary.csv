@@ -1,0 +1,5 @@
+protocol,seeds,folds_per_seed,ads_min,ads_median,ads_max,brands_min,brands_median,brands_max
+Random 5-fold,20,5,436,436.0,437,147,162.0,179
+Brand-disjoint (primary),20,5,398,432.5,520,33,52.0,85
+"Brand-disjoint, stratified",20,5,430,436.0,450,32,53.0,73
+Leave-one-brand-out,1,263,1,4.0,121,1,1.0,1

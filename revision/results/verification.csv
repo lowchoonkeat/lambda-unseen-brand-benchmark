@@ -1,0 +1,69 @@
+finding,quantity,reported,recomputed,difference,tolerance,pass,note
+1 Sample and brands,ads in the raw release,2183.0,2183.0,0.0,0.0,True,
+1 Sample and brands,analysed ads (two corrupted audio streams removed),2181.0,2181.0,0.0,0.0,True,
+1 Sample and brands,brands,263.0,263.0,0.0,0.0,True,
+1 Sample and brands,brands with >=5 ads,128.0,128.0,0.0,0.0,True,
+1 Sample and brands,ads in brands with >=5 ads,1837.0,1837.0,0.0,0.0,True,
+1 Sample and brands,official test ads,219.0,219.0,0.0,0.0,True,
+2 Brand overlap,official test ads whose brand occurs in training,217.0,217.0,0.0,0.0,True,
+3 Brand lookup,"official split, Spearman of brand lookup",0.6371273254010579,0.6371273254010579,0.0,0.0001,True,
+4 Random against brand-disjoint,"pooled rho, plain, Text+Visual",0.35776221195826663,0.35776221195826663,0.0,0.0001,True,
+5 Folds are brand-disjoint,"brands present in more than one fold, plain, max over seeds",0.0,0.0,0.0,0.0,True,
+4 Random against brand-disjoint,"pooled rho, plain, Visual",0.3458173249900501,0.3458173249900501,0.0,0.0001,True,
+4 Random against brand-disjoint,"pooled rho, plain, Text",0.30275884098908434,0.30275884098908434,0.0,0.0001,True,
+4 Random against brand-disjoint,"pooled rho, plain, Audio",0.17672760398347157,0.17672760398347157,0.0,0.0001,True,
+4 Random against brand-disjoint,"pooled rho, random, Text+Visual",0.4649565494748079,0.4649565494748079,0.0,0.0001,True,
+4 Random against brand-disjoint,"pooled rho, random, Visual",0.44845571882324275,0.44845571882324275,0.0,0.0001,True,
+4 Random against brand-disjoint,"pooled rho, random, Text",0.44745453698290116,0.44745453698290116,0.0,0.0001,True,
+4 Random against brand-disjoint,"pooled rho, random, Audio",0.25917864363093135,0.25917864363093135,0.0,0.0001,True,
+4 Random against brand-disjoint,"pooled rho, strat, Text+Visual",0.3733222091509268,0.3733222091509268,0.0,0.0001,True,
+5 Folds are brand-disjoint,"brands present in more than one fold, strat, max over seeds",0.0,0.0,0.0,0.0,True,
+4 Random against brand-disjoint,"pooled rho, strat, Visual",0.3705738740726586,0.3705738740726586,0.0,0.0001,True,
+4 Random against brand-disjoint,"pooled rho, strat, Text",0.3188308973728081,0.3188308973728081,0.0,0.0001,True,
+4 Random against brand-disjoint,"pooled rho, strat, Audio",0.19865243702780921,0.19865243702780921,0.0,0.0001,True,
+4 Random against brand-disjoint,"pooled rho, lobo, Text+Visual",0.37888530090879624,0.37888530090879624,0.0,0.0001,True,
+5 Folds are brand-disjoint,"brands present in more than one fold, lobo, max over seeds",0.0,0.0,0.0,0.0,True,
+4 Random against brand-disjoint,"pooled rho, lobo, Visual",0.36827729001826776,0.36827729001826776,0.0,0.0001,True,
+4 Random against brand-disjoint,"pooled rho, lobo, Text",0.3218724317434256,0.3218724317434256,0.0,0.0001,True,
+4 Random against brand-disjoint,"pooled rho, lobo, Audio",0.19000912877612888,0.19000912877612888,0.0,0.0001,True,
+6 Between and within brand,"between-brand rho, plain, T+V",0.562046534652933,0.5620465346529331,1.1102230246251565e-16,0.0001,True,
+6 Between and within brand,"within-brand rho (ad-count weighted), plain, T+V",-0.0041559896836808555,-0.004155989683680852,3.469446951953614e-18,0.0001,True,
+7 Brand-cluster bootstrap,"95% CI lower end, T+V pooled rho, plain",0.2593155730058938,0.25386954163738884,-0.005446031368504967,0.015,True,"own bootstrap, B=1000, own seed"
+7 Brand-cluster bootstrap,"95% CI upper end, T+V pooled rho, plain",0.4287150887087743,0.4210083241388313,-0.007706764569942959,0.015,True,"own bootstrap, B=1000, own seed"
+7 Brand-cluster bootstrap,"95% CI lower end, random minus plain, T+V",0.07691733569321534,0.07602659457528016,-0.000890741117935176,0.015,True,"own bootstrap, B=1000, own seed"
+7 Brand-cluster bootstrap,"95% CI upper end, random minus plain, T+V",0.1371566832217654,0.13834708335291324,0.001190400131147823,0.015,True,"own bootstrap, B=1000, own seed"
+7 Brand-cluster bootstrap,"95% CI lower end, T+V minus V",0.0050755202802390325,0.005045657936733865,-2.986234350516731e-05,0.015,True,"own bootstrap, B=1000, own seed"
+7 Brand-cluster bootstrap,"95% CI upper end, T+V minus V",0.01879714482774301,0.018346624566217395,-0.00045052026152561653,0.015,True,"own bootstrap, B=1000, own seed"
+7 Brand-cluster bootstrap,"95% CI lower end, T+V minus T",0.01647269611754642,0.014069064168639468,-0.002403631948906951,0.015,True,"own bootstrap, B=1000, own seed"
+7 Brand-cluster bootstrap,"95% CI upper end, T+V minus T",0.08533163677801754,0.0853000403391467,-3.1596438870837296e-05,0.015,True,"own bootstrap, B=1000, own seed"
+7 Brand-cluster bootstrap,"random minus plain, T+V, point estimate",0.10719433751654128,0.10719433751654128,0.0,0.0001,True,
+8 Brand-level variance (ICC),one-way ANOVA F,7.981169067539924,7.981169067539924,0.0,1e-06,True,
+8 Brand-level variance (ICC),group-size term k0,8.209540409714712,8.209540409714712,0.0,1e-06,True,
+8 Brand-level variance (ICC),"ICC(1), one-way ANOVA",0.45956833536925795,0.45956833536925795,0.0,1e-06,True,
+9 Rater counts,ads with a recall value impossible for 6 or 7 raters,298.0,298.0,0.0,0.0,True,
+9 Rater counts,distinct recall values,29.0,29.0,0.0,0.0,True,
+9 Rater counts,ads at recall 1.0,366.0,366.0,0.0,0.0,True,
+10 Stronger models and tuned heads,"pooled rho, strong.AllBlocks",0.3553550404448143,0.3553550404448143,0.0,0.0001,True,
+10 Stronger models and tuned heads,"pooled rho, strong.DINOv2",0.2538339448351598,0.2538339448351598,0.0,0.0001,True,
+10 Stronger models and tuned heads,"pooled rho, strong.VideoMAE",0.22944034309246847,0.22944034309246847,0.0,0.0001,True,
+10 Stronger models and tuned heads,"pooled rho, finetune.CLIP-finetuned",0.36148586671020305,0.36148586671020305,0.0,0.0001,True,
+10 Stronger models and tuned heads,"pooled rho, combined.Combined",0.3755652810689898,0.3755652810689898,0.0,0.0001,True,
+10 Stronger models and tuned heads,"pooled rho, nonlinear.RankNet|Text+Visual",0.3666676365894748,0.3666676365894748,0.0,0.0001,True,
+10 Stronger models and tuned heads,"pooled rho, nonlinear.LightGBM|Text+Visual",0.3375948354038084,0.3375948354038084,0.0,0.0001,True,
+11 Within-brand tests,"within-brand rho, seven.Text",0.020463938392528056,0.02046393839252806,3.469446951953614e-18,0.0001,True,
+11 Within-brand tests,"unadjusted one-sided permutation p, seven.Text",0.17478252174782521,0.18368163183681632,0.008899110088991108,0.01,True,"own permutation test, 10000 permutations"
+11 Within-brand tests,"Holm-adjusted p (over 32 tests), seven.Text",1.0,1.0,0.0,0.1,True,"own Holm on own p-values; Holm p is 32 times a permutation p whose standard error is about 0.001, so two runs differ by about 0.05 (tolerance 0.10)"
+11 Within-brand tests,"within-brand rho, seven.Text+Visual",-0.0041559896836808555,-0.004155989683680855,8.673617379884035e-19,0.0001,True,
+11 Within-brand tests,"unadjusted one-sided permutation p, seven.Text+Visual",0.5727427257274272,0.573042695730427,0.00029997000299974985,0.01,True,"own permutation test, 10000 permutations"
+11 Within-brand tests,"Holm-adjusted p (over 32 tests), seven.Text+Visual",1.0,1.0,0.0,0.1,True,"own Holm on own p-values; Holm p is 32 times a permutation p whose standard error is about 0.001, so two runs differ by about 0.05 (tolerance 0.10)"
+11 Within-brand tests,"within-brand rho, a7_strong.mpnet",0.05157130442417108,0.051571304424171065,-1.3877787807814457e-17,0.0001,True,
+11 Within-brand tests,"unadjusted one-sided permutation p, a7_strong.mpnet",0.011698830116988301,0.013398660133986601,0.0016998300169982997,0.01,True,"own permutation test, 10000 permutations"
+11 Within-brand tests,"Holm-adjusted p (over 32 tests), a7_strong.mpnet",0.37436256374362564,0.42875712428757123,0.05439456054394559,0.1,True,"own Holm on own p-values; Holm p is 32 times a permutation p whose standard error is about 0.001, so two runs differ by about 0.05 (tolerance 0.10)"
+11 Within-brand tests,smallest Holm-adjusted p over all 32 tests,0.37436256374362564,0.42875712428757123,0.05439456054394559,0.1,True,same tolerance as the single Holm p-values
+11 Within-brand tests,number of Holm-adjusted p below 0.05,0.0,0.0,0.0,0.0,True,
+12 Near-duplicates,pairs at similarity >= 0.95 (or same YouTube id) listed in the pair file,16.0,16.0,0.0,0.0,True,pair file lists the pairs found by diagnostics.py; the similarity search itself is not repeated
+12 Near-duplicates,"share of ads with a duplicate in another fold, plain folds",0.0014672168729940394,0.0014672168729940394,0.0,0.0002,True,
+13 Power and upper bound,observed within-brand rho of the seed-averaged T+V prediction,0.0019558636118071067,0.0019558636118071067,0.0,0.0001,True,
+13 Power and upper bound,97.5th percentile of the statistic at rho_L = 0 (detection threshold),0.04782109707593918,0.04805902323766155,0.00023792616172237102,0.004,True,"independent CPU simulation, 4,000 replicates"
+13 Power and upper bound,headline upper bound for T+V (largest rho_L with tail probability >= 2.5%),0.13,0.13,0.0,0.02,True,"independent CPU simulation, 3,000 replicates per grid point; tolerance allows two grid steps of Monte Carlo noise; tail probabilities by rho_L: 0.08:0.131, 0.09:0.104, 0.10:0.076, 0.11:0.060, 0.12:0.042, 0.13:0.030, 0.14:0.022, 0.15:0.016, 0.16:0.009, 0.17:0.006, 0.18:0.004, 0.19:0.004"
+13 Power and upper bound,power at rho_L = 0.19 (reported value is the headline 80% point),0.8,0.798,-0.0020000000000000018,0.05,True,independent CPU simulation

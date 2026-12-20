@@ -1,0 +1,4 @@
+id,value,ci_low,ci_high,population,split,metric,aggregation,seeds,source,script
+A9.warm_within.Visual,0.008369479728687063,-0.030442538416481653,0.04756119330414075,brands>=5,warm: 5-fold within brand,weighted within-brand Spearman (brand-demeaned target),perm p=0.3227; null p97.5=0.0350,1001-1005,results/warm_within.csv,diagnostics.py
+A9.warm_within.Text,0.012135643447220623,-0.023807625511814062,0.04431066011479668,brands>=5,warm: 5-fold within brand,weighted within-brand Spearman (brand-demeaned target),perm p=0.2619; null p97.5=0.0359,1001-1005,results/warm_within.csv,diagnostics.py
+A9.warm_within.Text+Visual,-0.010900644230136411,-0.04524949964893162,0.02124705857605451,brands>=5,warm: 5-fold within brand,weighted within-brand Spearman (brand-demeaned target),perm p=0.7467; null p97.5=0.0323,1001-1005,results/warm_within.csv,diagnostics.py

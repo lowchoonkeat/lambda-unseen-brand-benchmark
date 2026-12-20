@@ -1,0 +1,31 @@
+id,value,ci_low,ci_high,population,split,metric,aggregation,seeds,source,script
+a7_strong.VideoMAE.pooled,0.22944034309246847,0.16517784467608837,0.28517930002185876,all 2181 ads,plain,Spearman,"pooled, mean over seeds",1001-1020,results/a7_strong.csv,analyze_models.py
+a7_strong.VideoMAE.foldmean,0.25214689746355956,,,all 2181 ads,plain,Spearman,"mean of 5 fold rho, over seeds",1001-1020,results/a7_strong.csv,analyze_models.py
+a7_strong.VideoMAE.between,0.4302090396952686,0.30361647465198294,0.546120479041246,128 brands >=5 ads,plain,Spearman of brand means,"pooled, mean over seeds",1001-1020,results/a7_strong.csv,analyze_models.py
+a7_strong.VideoMAE.within,-0.030330587300535963,-0.08907382628054009,0.026614242025668734,brands >=5 ads,plain,weighted within-brand Spearman,perm p=0.9113; null p97.5=0.0449,1001-1020,results/a7_strong.csv,analyze_models.py
+a7_strong.VideoMAE.minus_Text+Visual,-0.12832186886579816,-0.18016217771671014,-0.0650089982512867,all 2181 ads,plain,Spearman difference,paired brand bootstrap; p=0.0010; Holm=0.0060,1001-1020,results/a7_strong.csv,analyze_models.py
+a7_strong.VideoMAE-4clip.pooled,0.1841540970683481,0.12487761398136141,0.2367267877369509,all 2181 ads,plain,Spearman,"pooled, mean over seeds",1001-1020,results/a7_strong.csv,analyze_models.py
+a7_strong.VideoMAE-4clip.foldmean,0.23507337623569757,,,all 2181 ads,plain,Spearman,"mean of 5 fold rho, over seeds",1001-1020,results/a7_strong.csv,analyze_models.py
+a7_strong.VideoMAE-4clip.between,0.3669805409410648,0.24958877981019265,0.4767038575582941,128 brands >=5 ads,plain,Spearman of brand means,"pooled, mean over seeds",1001-1020,results/a7_strong.csv,analyze_models.py
+a7_strong.VideoMAE-4clip.within,-0.03375293228587224,-0.08845729638150548,0.01957394374243251,brands >=5 ads,plain,weighted within-brand Spearman,perm p=0.9322; null p97.5=0.0441,1001-1020,results/a7_strong.csv,analyze_models.py
+a7_strong.VideoMAE-4clip.minus_Text+Visual,-0.17360811488991854,-0.23087591498016585,-0.10052493128209741,all 2181 ads,plain,Spearman difference,paired brand bootstrap; p=0.0010; Holm=0.0060,1001-1020,results/a7_strong.csv,analyze_models.py
+a7_strong.mpnet.pooled,0.3230604091936623,0.2367284671289656,0.38880098653965794,all 2181 ads,plain,Spearman,"pooled, mean over seeds",1001-1020,results/a7_strong.csv,analyze_models.py
+a7_strong.mpnet.foldmean,0.32357568690683924,,,all 2181 ads,plain,Spearman,"mean of 5 fold rho, over seeds",1001-1020,results/a7_strong.csv,analyze_models.py
+a7_strong.mpnet.between,0.5296765693020024,0.4141887410598036,0.6295545157077962,128 brands >=5 ads,plain,Spearman of brand means,"pooled, mean over seeds",1001-1020,results/a7_strong.csv,analyze_models.py
+a7_strong.mpnet.within,0.05157130442417108,-0.0005445272162130574,0.10272228048659388,brands >=5 ads,plain,weighted within-brand Spearman,perm p=0.0117; null p97.5=0.0444,1001-1020,results/a7_strong.csv,analyze_models.py
+a7_strong.mpnet.minus_Text+Visual,-0.03470180276460433,-0.0720107232074814,0.005918450088229944,all 2181 ads,plain,Spearman difference,paired brand bootstrap; p=0.0950; Holm=0.2849,1001-1020,results/a7_strong.csv,analyze_models.py
+a7_strong.DINOv2.pooled,0.2538339448351598,0.18027308053671184,0.3127873798458501,all 2181 ads,plain,Spearman,"pooled, mean over seeds",1001-1020,results/a7_strong.csv,analyze_models.py
+a7_strong.DINOv2.foldmean,0.2660857320590469,,,all 2181 ads,plain,Spearman,"mean of 5 fold rho, over seeds",1001-1020,results/a7_strong.csv,analyze_models.py
+a7_strong.DINOv2.between,0.478205194234911,0.3514020135213826,0.5944726408308709,128 brands >=5 ads,plain,Spearman of brand means,"pooled, mean over seeds",1001-1020,results/a7_strong.csv,analyze_models.py
+a7_strong.DINOv2.within,-0.02901310877944342,-0.07845255125191498,0.018712496903535786,brands >=5 ads,plain,weighted within-brand Spearman,perm p=0.9002; null p97.5=0.0439,1001-1020,results/a7_strong.csv,analyze_models.py
+a7_strong.DINOv2.minus_Text+Visual,-0.10392826712310682,-0.14213099016240177,-0.05415902829895554,all 2181 ads,plain,Spearman difference,paired brand bootstrap; p=0.0010; Holm=0.0060,1001-1020,results/a7_strong.csv,analyze_models.py
+a7_strong.CLIP-concat8.pooled,0.3636323827689853,0.25874846691618647,0.44045952585879083,all 2181 ads,plain,Spearman,"pooled, mean over seeds",1001-1020,results/a7_strong.csv,analyze_models.py
+a7_strong.CLIP-concat8.foldmean,0.35265781998371776,,,all 2181 ads,plain,Spearman,"mean of 5 fold rho, over seeds",1001-1020,results/a7_strong.csv,analyze_models.py
+a7_strong.CLIP-concat8.between,0.570310841397115,0.45486241757340534,0.6701846310326033,128 brands >=5 ads,plain,Spearman of brand means,"pooled, mean over seeds",1001-1020,results/a7_strong.csv,analyze_models.py
+a7_strong.CLIP-concat8.within,-0.013596908916107793,-0.061853996989437575,0.03125898766852746,brands >=5 ads,plain,weighted within-brand Spearman,perm p=0.7253; null p97.5=0.0437,1001-1020,results/a7_strong.csv,analyze_models.py
+a7_strong.CLIP-concat8.minus_Text+Visual,0.005870170810718667,-0.011287706405152722,0.02412959601645741,all 2181 ads,plain,Spearman difference,paired brand bootstrap; p=0.5047; Holm=1.0000,1001-1020,results/a7_strong.csv,analyze_models.py
+a7_strong.AllBlocks.pooled,0.3553550404448143,0.2608123038540706,0.4234327800544504,all 2181 ads,plain,Spearman,"pooled, mean over seeds",1001-1020,results/a7_strong.csv,analyze_models.py
+a7_strong.AllBlocks.foldmean,0.34508229873972623,,,all 2181 ads,plain,Spearman,"mean of 5 fold rho, over seeds",1001-1020,results/a7_strong.csv,analyze_models.py
+a7_strong.AllBlocks.between,0.5648580985021818,0.450439702111445,0.658301648661383,128 brands >=5 ads,plain,Spearman of brand means,"pooled, mean over seeds",1001-1020,results/a7_strong.csv,analyze_models.py
+a7_strong.AllBlocks.within,0.00433519107449385,-0.044180946981821276,0.049084850619684345,brands >=5 ads,plain,weighted within-brand Spearman,perm p=0.4129; null p97.5=0.0413,1001-1020,results/a7_strong.csv,analyze_models.py
+a7_strong.AllBlocks.minus_Text+Visual,-0.002407171513452322,-0.017699883778246456,0.013375311460260142,all 2181 ads,plain,Spearman difference,paired brand bootstrap; p=0.7566; Holm=1.0000,1001-1020,results/a7_strong.csv,analyze_models.py

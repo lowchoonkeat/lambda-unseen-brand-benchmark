@@ -1,0 +1,13 @@
+check,value
+ridge_max_abs_diff_alpha_0.1,4.803841598244318e-05
+ridge_max_abs_diff_alpha_1,3.837767091896538e-06
+ridge_max_abs_diff_alpha_10,4.004372802235423e-07
+plain_folds_brand_disjoint_all_seeds,1.0
+pooled_scipy_minus_ours_Text,0.0
+pooled_scipy_minus_ours_Visual,0.0
+wspear_unit_weights_minus_scipy_Visual,-1.1102230246251565e-16
+pooled_scipy_minus_ours_Audio,-2.7755575615628914e-17
+pooled_scipy_minus_ours_Text+Visual,0.0
+pooled_scipy_minus_ours_Text+Audio,5.551115123125783e-17
+pooled_scipy_minus_ours_Visual+Audio,0.0
+pooled_scipy_minus_ours_Text+Visual+Audio,-5.551115123125783e-17

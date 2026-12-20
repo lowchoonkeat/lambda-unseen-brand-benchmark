@@ -1,0 +1,2182 @@
+video_id,brand,brand_norm,recall_score,fold,repeat
+1437,Mondelez International,mondelezinternational,0.33,3,1002
+37,Burger King,burgerking,0.8,2,1002
+1806,Xerox,xerox,0.86,2,1002
+1055,Ulta Beauty,ultabeauty,0.57,2,1002
+1839,Albertsons,albertsons,0.33,3,1002
+761,Burlington Stores,burlingtonstores,0.43,4,1002
+1625,Micron Technology,microntechnology,0.29,3,1002
+2383,Walt-Disney,waltdisney,1.0,4,1002
+2084,Ford Motor Company,fordmotorcompany,1.0,3,1002
+1498,Edison International,edisoninternational,0.12,5,1002
+1092,Burlington Stores,burlingtonstores,0.71,4,1002
+947,Thermofisher Scientific,thermofisherscientific,0.29,4,1002
+2386,Publix Supermarkets,publixsupermarkets,0.17,2,1002
+1201,Ulta Beauty,ultabeauty,0.8,2,1002
+2710,Texas Instruments,texasinstruments,0.71,4,1002
+2354,Ebay,ebay,0.86,3,1002
+228,Lexus,lexus,0.5,1,1002
+1662,Wayfair,wayfair,0.67,1,1002
+134,Prada,prada,1.0,4,1002
+1678,Costco,costco,0.29,3,1002
+1582,Walt-Disney,waltdisney,0.86,4,1002
+1011,Ulta Beauty,ultabeauty,1.0,2,1002
+1309,Nvidia,nvidia,0.57,2,1002
+1694,Sherwin-Williams,sherwinwilliams,0.5,5,1002
+830,Thermofisher Scientific,thermofisherscientific,0.44,4,1002
+1059,Netflix,netflix,0.67,5,1002
+1027,Sprouts Farmersmarket,sproutsfarmersmarket,0.25,1,1002
+1266,Netflix,netflix,1.0,5,1002
+1912,At&T,att,0.5,2,1002
+1617,Owenscorning,owenscorning,0.5,5,1002
+1359,Williams-Sonoma,williamssonoma,0.5,4,1002
+1423,Adobe,adobe,0.6,3,1002
+2419,Sherwin-Williams,sherwinwilliams,0.33,5,1002
+2140,Walt-Disney,waltdisney,0.8,4,1002
+2133,Colgate-Palmolive,colgatepalmolive,0.5,5,1002
+158,Mercedes Benz,mercedesbenz,0.83,1,1002
+1023,Uber Technologies,ubertechnologies,0.83,1,1002
+907,Adobe,adobe,0.86,3,1002
+1950,Viacom,viacom,1.0,1,1002
+2010,Airproducts&Chemicals,airproductschemicals,0.71,4,1002
+832,Homedepot,homedepot,0.4,2,1002
+357,Gucci,gucci,0.8,1,1002
+1840,Ally Financial,allyfinancial,0.4,3,1002
+726,Walt-Disney,waltdisney,1.0,4,1002
+101,Bank Of America,bankofamerica,0.8,2,1002
+2703,Lockheed Martin,lockheedmartin,0.71,4,1002
+1960,Wayfair,wayfair,1.0,1,1002
+829,General Electric,generalelectric,0.43,3,1002
+1020,Jacob Sengineering Group,jacobsengineeringgroup,0.14,3,1002
+1260,Best Buy,bestbuy,0.71,3,1002
+2099,Amazon,amazon,0.67,4,1002
+1540,Netflix,netflix,1.0,5,1002
+2547,Sherwin-Williams,sherwinwilliams,0.29,5,1002
+541,Bath & Body Works,bathbodyworks,1.0,2,1002
+1475,Statefarm Insurance,statefarminsurance,0.83,5,1002
+2626,Amazon,amazon,0.86,4,1002
+317,Giant Eagle,gianteagle,0.67,1,1002
+2161,Footlocker,footlocker,0.29,3,1002
+903,Allstate,allstate,0.43,1,1002
+531,Delta Airlines,deltaairlines,0.83,2,1002
+319,Glossier,glossier,0.67,3,1002
+346,Sap Concur,sapconcur,0.57,2,1002
+1422,Netflix,netflix,0.86,5,1002
+815,Consolidatededison,consolidatededison,0.17,2,1002
+1208,Usfoods,usfoods,0.09,4,1002
+1410,Clorox,clorox,0.43,1,1002
+939,Qurate Retail,qurateretail,0.0,2,1002
+1202,Apple,apple,0.67,5,1002
+1895,Northropgrumman,northropgrumman,0.67,2,1002
+2057,O'Reilly Automotive,oreillyautomotive,0.57,4,1002
+2158,Procter&Gamble,proctergamble,0.17,5,1002
+260,Fitbit ,fitbit,0.86,1,1002
+431,Sofi,sofi,0.43,3,1002
+1813,Northwestern Mutual,northwesternmutual,0.4,2,1002
+2348,Ralphlauren,ralphlauren,0.33,2,1002
+1783,Ebay,ebay,0.43,3,1002
+2257,Nvidia,nvidia,0.57,2,1002
+875,Abbott Laboratories,abbottlaboratories,0.4,4,1002
+1831,Best Buy,bestbuy,0.57,3,1002
+2214,Costco,costco,0.8,3,1002
+1590,Progressive,progressive,0.17,4,1002
+2538,Wayfair,wayfair,0.29,1,1002
+194,Skechers,skechers,0.75,3,1002
+236,Fitbit ,fitbit,1.0,1,1002
+1570,Thermofisher Scientific,thermofisherscientific,0.17,4,1002
+2190,Cisco Systems,ciscosystems,0.71,4,1002
+474,Kohl'S,kohls,1.0,2,1002
+1109,Lithia Motors,lithiamotors,0.29,2,1002
+528,Fitbit ,fitbit,1.0,1,1002
+2165,Farmers Insurance Exchange,farmersinsuranceexchange,0.4,1,1002
+1016,Best Buy,bestbuy,0.71,3,1002
+856,Rockwell Automation,rockwellautomation,0.67,1,1002
+99,Kelloggs,kelloggs,1.0,1,1002
+1307,Allstate,allstate,0.17,1,1002
+435,Skechers,skechers,1.0,3,1002
+1934,Lithia Motors,lithiamotors,0.4,2,1002
+1233,Uber Technologies,ubertechnologies,0.71,1,1002
+1687,Uber Technologies,ubertechnologies,1.0,1,1002
+1108,Autoliv,autoliv,0.29,3,1002
+195,Brooks Brothers,brooksbrothers,0.67,3,1002
+1740,Dick'S Sporting Goods,dickssportinggoods,1.0,5,1002
+2451,Dick'S Sporting Goods,dickssportinggoods,1.0,5,1002
+1618,Netflix,netflix,0.33,5,1002
+2380,Wayfair,wayfair,0.83,1,1002
+2009,Esteelauder,esteelauder,0.5,1,1002
+1363,Walt-Disney,waltdisney,0.71,4,1002
+96,Mastercard,mastercard,0.86,4,1002
+1798,Adobe,adobe,0.0,3,1002
+1151,Costco,costco,0.5,3,1002
+1012,Otis Worldwide,otisworldwide,0.14,4,1002
+805,Adobe,adobe,1.0,3,1002
+2265,3M,3m,0.0,5,1002
+1749,Walt-Disney,waltdisney,0.8,4,1002
+2564,Walt-Disney,waltdisney,0.86,4,1002
+1229,Ralphlauren,ralphlauren,0.71,2,1002
+1191,Farmers Insurance Exchange,farmersinsuranceexchange,0.86,1,1002
+199,Fitbit ,fitbit,0.83,1,1002
+1219,Amazon,amazon,1.0,4,1002
+1954,Netflix,netflix,0.86,5,1002
+2289,Adobe,adobe,0.43,3,1002
+802,Netflix,netflix,1.0,5,1002
+978,Viacom,viacom,0.71,1,1002
+1216,Ulta Beauty,ultabeauty,0.8,2,1002
+756,Esteelauder,esteelauder,0.57,1,1002
+1679,Xerox,xerox,0.83,2,1002
+1885,Clorox,clorox,0.33,1,1002
+2035,Nvidia,nvidia,1.0,2,1002
+2192,T,t,0.4,5,1002
+170,Columbia Sportswear,columbiasportswear,0.86,3,1002
+368,Fitbit ,fitbit,0.83,1,1002
+307,Coca Cola,cocacola,1.0,3,1002
+915,Ulta Beauty,ultabeauty,0.29,2,1002
+1399,Thermofisher Scientific,thermofisherscientific,0.57,4,1002
+466,Humana,humana,0.57,4,1002
+434,Ford Motor Company,fordmotorcompany,0.71,3,1002
+2173,Corning,corning,0.17,4,1002
+63,Fitbit ,fitbit,0.83,1,1002
+2003,Ulta Beauty,ultabeauty,0.6,2,1002
+2247,Amazon,amazon,0.86,4,1002
+509,Columbia Sportswear,columbiasportswear,0.67,3,1002
+2653,Clorox,clorox,0.0,1,1002
+2256,Ralphlauren,ralphlauren,0.71,2,1002
+1723,Williams-Sonoma,williamssonoma,0.0,4,1002
+2666,Intuit,intuit,0.4,4,1002
+2059,Keurig Drpepper,keurigdrpepper,0.29,4,1002
+893,Ralphlauren,ralphlauren,0.57,2,1002
+262,The New York Times,thenewyorktimes,0.75,5,1002
+2639,Keurig Drpepper,keurigdrpepper,0.75,4,1002
+1769,Netflix,netflix,0.71,5,1002
+1321,Best Buy,bestbuy,0.5,3,1002
+2356,Dick'S Sporting Goods,dickssportinggoods,1.0,5,1002
+543,Casio,casio,0.75,5,1002
+227,Walmart,walmart,0.86,2,1002
+2227,Walt-Disney,waltdisney,0.6,4,1002
+1622,Costco,costco,0.43,3,1002
+1148,Viacom,viacom,0.71,1,1002
+1488,Adobe,adobe,1.0,3,1002
+1018,Northropgrumman,northropgrumman,0.57,2,1002
+2279,Netflix,netflix,1.0,5,1002
+152,Redbull,redbull,1.0,1,1002
+2146,Adobe,adobe,0.71,3,1002
+1944,Walt-Disney,waltdisney,0.67,4,1002
+1429,Xerox,xerox,0.43,2,1002
+2206,Thermofisher Scientific,thermofisherscientific,0.67,4,1002
+312,Walmart,walmart,1.0,2,1002
+426,Gap,gap,0.5,3,1002
+385,Tyson Foods,tysonfoods,0.71,5,1002
+2111,Publix Supermarkets,publixsupermarkets,0.57,2,1002
+271,Perdue Farms,perduefarms,0.29,4,1002
+1753,Advance Autoparts,advanceautoparts,0.17,5,1002
+1490,Bedbath&Beyond,bedbathbeyond,0.6,3,1002
+1448,Sherwin-Williams,sherwinwilliams,0.5,5,1002
+2205,Walt-Disney,waltdisney,0.17,4,1002
+1289,3M,3m,0.86,5,1002
+1642,Conagra Brands,conagrabrands,0.17,4,1002
+2309,Viacom,viacom,0.67,1,1002
+184,Sofi,sofi,0.86,3,1002
+2567,Advance Autoparts,advanceautoparts,0.29,5,1002
+1195,Nvidia,nvidia,0.83,2,1002
+1175,Corning,corning,0.29,4,1002
+1866,Sprouts Farmersmarket,sproutsfarmersmarket,0.17,1,1002
+272,Heinz,heinz,1.0,5,1002
+1586,Texas Instruments,texasinstruments,1.0,4,1002
+2302,Viacom,viacom,0.67,1,1002
+807,Ralphlauren,ralphlauren,0.6,2,1002
+2200,Ppg,ppg,0.17,4,1002
+1727,Netflix,netflix,0.33,5,1002
+1358,Wellsfargo,wellsfargo,0.71,5,1002
+295,Carrabbas Italian Grill,carrabbasitaliangrill,1.0,2,1002
+1778,Cognizant,cognizant,0.29,4,1002
+2088,Netflix,netflix,1.0,5,1002
+1550,Dick'S Sporting Goods,dickssportinggoods,1.0,5,1002
+1751,Costco,costco,0.86,3,1002
+1067,Ebay,ebay,0.71,3,1002
+298,Neiman Marcus,neimanmarcus,0.6,4,1002
+2208,Bedbath&Beyond,bedbathbeyond,0.43,3,1002
+221,Prada,prada,0.57,4,1002
+1955,Arrow Electronics,arrowelectronics,1.0,5,1002
+2424,Dupont,dupont,0.33,4,1002
+354,Pepsi,pepsi,1.0,5,1002
+444,Kfc,kfc,0.83,2,1002
+2120,Ralphlauren,ralphlauren,0.71,2,1002
+276,Skechers,skechers,1.0,3,1002
+1005,Academy Sports Andoutdoors,academysportsandoutdoors,0.75,4,1002
+2620,Airproducts&Chemicals,airproductschemicals,0.5,4,1002
+1097,Viacom,viacom,0.71,1,1002
+1984,Bedbath&Beyond,bedbathbeyond,0.43,3,1002
+1031,Publix Supermarkets,publixsupermarkets,0.29,2,1002
+2292,Capitalone,capitalone,0.38,3,1002
+1021,Ncr,ncr,0.67,1,1002
+2157,Uber Technologies,ubertechnologies,0.57,1,1002
+1952,Microsoft,microsoft,0.71,2,1002
+1106,Walt-Disney,waltdisney,0.71,4,1002
+265,Cadillac,cadillac,0.89,3,1002
+738,Ulta Beauty,ultabeauty,0.0,2,1002
+21,Burberry,burberry,1.0,1,1002
+2219,Netflix,netflix,1.0,5,1002
+1135,J,j,1.0,4,1002
+977,At&T,att,0.71,2,1002
+2599,M&Tbank,mtbank,0.17,1,1002
+2069,Nvidia,nvidia,0.43,2,1002
+1113,Mondelez International,mondelezinternational,0.33,3,1002
+847,Facebook,facebook,0.86,1,1002
+757,Sprouts Farmersmarket,sproutsfarmersmarket,0.43,1,1002
+2112,Costco,costco,0.57,3,1002
+329,Bath & Body Works,bathbodyworks,0.4,2,1002
+391,Audi,audi,1.0,1,1002
+251,Glossier,glossier,0.67,3,1002
+2441,Tractor Supply,tractorsupply,0.57,4,1002
+721,Homedepot,homedepot,0.5,2,1002
+2556,American Airlines Group,americanairlinesgroup,0.75,5,1002
+1644,Clorox,clorox,0.4,1,1002
+472,Lays,lays,1.0,1,1002
+2046,Apple,apple,1.0,5,1002
+87,Lexus,lexus,0.43,1,1002
+1187,Costco,costco,0.6,3,1002
+975,Viacom,viacom,1.0,1,1002
+2509,Walt-Disney,waltdisney,0.83,4,1002
+64,Boars Head,boarshead,0.5,5,1002
+1412,Walt-Disney,waltdisney,0.67,4,1002
+2482,Netflix,netflix,0.75,5,1002
+2389,Hartford Financial Services,hartfordfinancialservices,0.43,5,1002
+244,Louis Vuitton,louisvuitton,0.71,2,1002
+1069,Netflix,netflix,0.86,5,1002
+1906,Dick'S Sporting Goods,dickssportinggoods,0.86,5,1002
+2137,Mondelez International,mondelezinternational,0.29,3,1002
+1645,Boeing,boeing,0.86,3,1002
+230,Gucci,gucci,0.71,1,1002
+1601,Square,square,0.43,1,1002
+2615,Borgwarner,borgwarner,0.33,2,1002
+384,Redbull,redbull,1.0,1,1002
+2175,3M,3m,0.5,5,1002
+470,Adidas,adidas,1.0,5,1002
+1635,Rockwell Automation,rockwellautomation,0.29,1,1002
+2506,Ulta Beauty,ultabeauty,0.57,2,1002
+2216,Costco,costco,0.14,3,1002
+433,Fitbit ,fitbit,1.0,1,1002
+784,Ulta Beauty,ultabeauty,0.17,2,1002
+1101,Netflix,netflix,1.0,5,1002
+1563,Wayfair,wayfair,0.71,1,1002
+2184,Square,square,0.29,1,1002
+208,Apple,apple,1.0,5,1002
+198,Redbull,redbull,1.0,1,1002
+2221,Nvidia,nvidia,0.8,2,1002
+740,Ulta Beauty,ultabeauty,0.71,2,1002
+1345,Ulta Beauty,ultabeauty,0.71,2,1002
+2597,Adobe,adobe,0.86,3,1002
+1163,Regionsfinancial,regionsfinancial,0.43,2,1002
+399,Columbia Sportswear,columbiasportswear,0.6,3,1002
+542,Chanel,chanel,0.57,4,1002
+1015,Clorox,clorox,1.0,1,1002
+1468,Costco,costco,0.6,3,1002
+2555,Usfoods,usfoods,0.86,4,1002
+445,Rolls Royce,rollsroyce,1.0,5,1002
+860,Netflix,netflix,0.71,5,1002
+302,Burberry,burberry,1.0,1,1002
+2152,Nvidia,nvidia,0.5,2,1002
+29,Frito Lay,fritolay,0.83,5,1002
+2575,Dick'S Sporting Goods,dickssportinggoods,0.5,5,1002
+1344,Advance Autoparts,advanceautoparts,0.29,5,1002
+2378,Motorola,motorola,0.67,3,1002
+873,Viacom,viacom,0.5,1,1002
+2072,Ebay,ebay,0.5,3,1002
+1923,Viacom,viacom,0.5,1,1002
+1876,Advance Autoparts,advanceautoparts,0.33,5,1002
+995,Williams-Sonoma,williamssonoma,0.0,4,1002
+1378,Williams-Sonoma,williamssonoma,1.0,4,1002
+2552,Costco,costco,0.5,3,1002
+2333,Wayfair,wayfair,0.2,1,1002
+1144,Ralphlauren,ralphlauren,0.5,2,1002
+1288,Sherwin-Williams,sherwinwilliams,0.43,5,1002
+2496,Sherwin-Williams,sherwinwilliams,0.29,5,1002
+335,Dunkin,dunkin,0.86,5,1002
+28,Cheetos,cheetos,1.0,2,1002
+1697,Western Digital,westerndigital,0.29,2,1002
+360,Tesla,tesla,1.0,2,1002
+1852,Uber Technologies,ubertechnologies,0.57,1,1002
+984,Ulta Beauty,ultabeauty,0.57,2,1002
+1181,Nvidia,nvidia,0.86,2,1002
+2420,Walt-Disney,waltdisney,0.43,4,1002
+798,American Airlines Group,americanairlinesgroup,0.57,5,1002
+1532,Best Buy,bestbuy,0.43,3,1002
+2130,Prudential Financial,prudentialfinancial,0.33,5,1002
+38,Ferrero,ferrero,1.0,3,1002
+216,Brooks Brothers,brooksbrothers,0.44,3,1002
+1062,Esteelauder,esteelauder,0.5,1,1002
+2439,Adobe,adobe,1.0,3,1002
+1323,Lockheed Martin,lockheedmartin,0.5,4,1002
+417,Redbull,redbull,1.0,1,1002
+45,Prada,prada,1.0,4,1002
+374,Amd,amd,0.6,1,1002
+150,Pepsi,pepsi,0.86,5,1002
+436,Revlon,revlon,0.8,5,1002
+238,Burts Bees,burtsbees,0.5,4,1002
+1176,Wayfair,wayfair,0.67,1,1002
+2203,Netflix,netflix,0.86,5,1002
+2645,Cmsenergy,cmsenergy,0.29,3,1002
+2267,Netflix,netflix,0.86,5,1002
+294,Lexus,lexus,0.5,1,1002
+1646,Nvidia,nvidia,0.6,2,1002
+2477,Amazon,amazon,0.83,4,1002
+2166,Wayfair,wayfair,0.43,1,1002
+1281,Clorox,clorox,0.67,1,1002
+2574,American Express,americanexpress,0.67,3,1002
+1088,Cigna,cigna,1.0,2,1002
+114,Brainly,brainly,1.0,1,1002
+1010,O'Reilly Automotive,oreillyautomotive,0.71,4,1002
+724,Viacom,viacom,0.33,1,1002
+1659,Walt-Disney,waltdisney,0.86,4,1002
+1291,Toll Brothers,tollbrothers,0.83,4,1002
+2210,O'Reilly Automotive,oreillyautomotive,0.71,4,1002
+881,Costco,costco,0.57,3,1002
+1956,O'Reilly Automotive,oreillyautomotive,0.43,4,1002
+1789,Nvidia,nvidia,0.71,2,1002
+2346,Costco,costco,0.57,3,1002
+734,Nvidia,nvidia,1.0,2,1002
+1419,Cisco Systems,ciscosystems,0.83,4,1002
+34,Kfc,kfc,0.67,2,1002
+1310,Adobe,adobe,0.67,3,1002
+2269,Sonica Utomotive,sonicautomotive,0.0,2,1002
+1077,Costco,costco,0.43,3,1002
+1990,Cigna,cigna,1.0,2,1002
+2222,Apple,apple,1.0,5,1002
+2229,Netflix,netflix,0.67,5,1002
+989,Walgreens,walgreens,0.5,4,1002
+2562,At&T,att,1.0,2,1002
+1397,Nvidia,nvidia,0.83,2,1002
+1121,T,t,0.29,5,1002
+362,Gatorade,gatorade,0.75,1,1002
+2174,O'Reilly Automotive,oreillyautomotive,0.5,4,1002
+1086,Newmont,newmont,0.4,2,1002
+2167,Statefarm Insurance,statefarminsurance,0.71,5,1002
+1666,Liberty Mutual,libertymutual,0.5,5,1002
+2278,Casey'S Generalstores,caseysgeneralstores,0.43,3,1002
+762,Uber Technologies,ubertechnologies,0.67,1,1002
+2557,Macy'S,macys,0.57,5,1002
+2530,Carmax,carmax,0.5,3,1002
+2446,Western Digital,westerndigital,0.5,2,1002
+2096,Costco,costco,0.43,3,1002
+2510,Western Digital,westerndigital,0.29,2,1002
+1672,Clorox,clorox,0.43,1,1002
+1718,First Energy,firstenergy,0.17,4,1002
+483,Pepsi,pepsi,1.0,5,1002
+1401,Walt-Disney,waltdisney,0.86,4,1002
+449,Delta Airlines,deltaairlines,1.0,2,1002
+1512,O'Reilly Automotive,oreillyautomotive,0.43,4,1002
+2600,Ibm,ibm,0.86,3,1002
+1556,Owenscorning,owenscorning,0.43,5,1002
+2526,Facebook,facebook,0.86,1,1002
+1085,Costco,costco,0.5,3,1002
+2045,Wellsfargo,wellsfargo,0.71,5,1002
+1314,Viacom,viacom,0.5,1,1002
+1542,Costco,costco,0.6,3,1002
+331,Brooks Running,brooksrunning,0.5,1,1002
+1793,Homedepot,homedepot,0.17,2,1002
+1882,Cigna,cigna,0.17,2,1002
+991,Johnson&Johnson,johnsonjohnson,0.83,3,1002
+853,Academy Sports Andoutdoors,academysportsandoutdoors,0.57,4,1002
+1829,Bedbath&Beyond,bedbathbeyond,0.71,3,1002
+1039,Sherwin-Williams,sherwinwilliams,0.33,5,1002
+2423,Homedepot,homedepot,0.57,2,1002
+1316,Western Digital,westerndigital,0.17,2,1002
+2527,Arrow Electronics,arrowelectronics,0.33,5,1002
+1483,Walt-Disney,waltdisney,0.71,4,1002
+1041,Bedbath&Beyond,bedbathbeyond,0.5,3,1002
+1896,Boeing,boeing,0.57,3,1002
+1713,Ulta Beauty,ultabeauty,1.0,2,1002
+2654,Motorola,motorola,0.8,3,1002
+2606,Netflix,netflix,0.67,5,1002
+381,Brooks Running,brooksrunning,0.43,1,1002
+53,Mastercard,mastercard,0.71,4,1002
+1334,Esteelauder,esteelauder,1.0,1,1002
+2211,Esteelauder,esteelauder,0.29,1,1002
+116,Brooks Brothers,brooksbrothers,0.5,3,1002
+313,Lays,lays,0.83,1,1002
+994,Biglots,biglots,0.0,1,1002
+863,Viacom,viacom,0.71,1,1002
+2372,Homedepot,homedepot,0.67,2,1002
+1905,Xerox,xerox,0.71,2,1002
+1479,Sherwin-Williams,sherwinwilliams,0.57,5,1002
+1014,Dick'S Sporting Goods,dickssportinggoods,0.67,5,1002
+2406,Williams-Sonoma,williamssonoma,0.29,4,1002
+2307,American Airlines Group,americanairlinesgroup,0.71,5,1002
+1250,Clorox,clorox,0.71,1,1002
+755,Best Buy,bestbuy,0.71,3,1002
+2341,Cummins,cummins,0.25,5,1002
+778,Adobe,adobe,0.5,3,1002
+1845,Sherwin-Williams,sherwinwilliams,1.0,5,1002
+1861,American Express,americanexpress,0.71,3,1002
+1147,Netflix,netflix,0.86,5,1002
+796,Synchrony Financial,synchronyfinancial,0.43,2,1002
+1777,Adobe,adobe,0.67,3,1002
+220,Wework,wework,0.6,3,1002
+1238,Bedbath&Beyond,bedbathbeyond,0.67,3,1002
+2125,Ford Motor Company,fordmotorcompany,1.0,3,1002
+2338,Esteelauder,esteelauder,0.33,1,1002
+1595,Netflix,netflix,1.0,5,1002
+1862,Ulta Beauty,ultabeauty,0.29,2,1002
+1786,Becton Dickinson,bectondickinson,0.5,1,1002
+2604,3M,3m,0.5,5,1002
+1964,Nvidia,nvidia,1.0,2,1002
+1991,Exxonmobil,exxonmobil,0.57,4,1002
+1549,Ralphlauren,ralphlauren,1.0,2,1002
+420,Pepsi,pepsi,0.86,5,1002
+551,Walmart,walmart,0.86,2,1002
+1545,Uber Technologies,ubertechnologies,0.86,1,1002
+351,Adidas,adidas,0.83,5,1002
+2296,Kroger,kroger,0.43,5,1002
+501,Burts Bees,burtsbees,0.71,4,1002
+1692,Liberty Mutual,libertymutual,0.67,5,1002
+245,Humana,humana,0.5,4,1002
+2625,Becton Dickinson,bectondickinson,0.17,1,1002
+323,Frito Lay,fritolay,0.8,5,1002
+927,Nvidia,nvidia,0.8,2,1002
+1973,Netflix,netflix,0.8,5,1002
+95,Carrabbas Italian Grill,carrabbasitaliangrill,0.0,2,1002
+1273,Adobe,adobe,0.86,3,1002
+289,Southwest Airlines,southwestairlines,0.71,3,1002
+2209,Clorox,clorox,0.33,1,1002
+291,Princes Cruises,princescruises,0.33,4,1002
+1366,Dick'S Sporting Goods,dickssportinggoods,0.67,5,1002
+471,Solarcity,solarcity,0.86,4,1002
+1019,Netflix,netflix,1.0,5,1002
+1732,Costco,costco,0.33,3,1002
+1519,Netflix,netflix,0.86,5,1002
+171,Kfc,kfc,0.86,2,1002
+1903,At&T,att,0.0,2,1002
+931,Halliburton,halliburton,0.0,5,1002
+1342,Uber Technologies,ubertechnologies,0.75,1,1002
+1654,Walgreens,walgreens,0.14,4,1002
+1493,Kroger,kroger,0.5,5,1002
+2528,Netflix,netflix,1.0,5,1002
+1790,Sprouts Farmersmarket,sproutsfarmersmarket,0.71,1,1002
+2651,Nvidia,nvidia,0.71,2,1002
+1726,Mondelez International,mondelezinternational,0.57,3,1002
+1313,Ulta Beauty,ultabeauty,0.4,2,1002
+1225,Facebook,facebook,1.0,1,1002
+1979,Uber Technologies,ubertechnologies,0.86,1,1002
+1213,Sherwin-Williams,sherwinwilliams,0.5,5,1002
+1042,Lockheed Martin,lockheedmartin,0.14,4,1002
+505,Fitbit ,fitbit,0.83,1,1002
+1442,Costco,costco,0.0,3,1002
+2700,Nasdaq,nasdaq,0.5,4,1002
+290,Kelloggs,kelloggs,0.71,1,1002
+2272,Walt-Disney,waltdisney,0.71,4,1002
+727,Fastenal,fastenal,0.6,1,1002
+5,Brainly,brainly,1.0,1,1002
+1489,Adobe,adobe,0.86,3,1002
+480,Audi,audi,0.83,1,1002
+176,Nescafe,nescafe,0.83,2,1002
+1832,Ford Motor Company,fordmotorcompany,0.71,3,1002
+867,Ulta Beauty,ultabeauty,0.71,2,1002
+2475,At&T,att,0.5,2,1002
+2601,Sherwin-Williams,sherwinwilliams,0.4,5,1002
+1565,Procter&Gamble,proctergamble,0.14,5,1002
+1149,Dick'S Sporting Goods,dickssportinggoods,0.67,5,1002
+1177,Massachusetts Mutual,massachusettsmutual,0.62,4,1002
+2197,Capitalone,capitalone,0.43,3,1002
+1747,Esteelauder,esteelauder,0.43,1,1002
+2647,General Electric,generalelectric,0.43,3,1002
+395,Louis Vuitton,louisvuitton,0.67,2,1002
+2481,Owenscorning,owenscorning,0.4,5,1002
+1232,Netflix,netflix,1.0,5,1002
+1296,Square,square,0.57,1,1002
+1137,Walt-Disney,waltdisney,1.0,4,1002
+1180,Netflix,netflix,1.0,5,1002
+1435,Cisco Systems,ciscosystems,1.0,4,1002
+2290,Advance Autoparts,advanceautoparts,0.2,5,1002
+951,Fedex,fedex,1.0,1,1002
+2172,Costco,costco,0.29,3,1002
+2382,Avery Dennison,averydennison,0.2,4,1002
+1347,Walt-Disney,waltdisney,0.83,4,1002
+897,Academy Sports Andoutdoors,academysportsandoutdoors,0.71,4,1002
+179,Oakley,oakley,0.4,5,1002
+1447,Biglots,biglots,0.17,1,1002
+759,American Express,americanexpress,0.29,3,1002
+861,Sprouts Farmersmarket,sproutsfarmersmarket,0.17,1,1002
+2471,Adobe,adobe,0.71,3,1002
+1441,Amazon,amazon,0.67,4,1002
+387,Amd,amd,0.67,1,1002
+908,Waste Management,wastemanagement,0.71,2,1002
+1836,Cisco Systems,ciscosystems,1.0,4,1002
+1384,Square,square,0.8,1,1002
+1857,Viacom,viacom,1.0,1,1002
+1959,Toll Brothers,tollbrothers,0.5,4,1002
+514,Lexus,lexus,1.0,1,1002
+1371,Arrow Electronics,arrowelectronics,0.71,5,1002
+2127,Abbott Laboratories,abbottlaboratories,0.0,4,1002
+1204,Netflix,netflix,0.83,5,1002
+2366,Sherwin-Williams,sherwinwilliams,0.33,5,1002
+811,Burlington Stores,burlingtonstores,0.71,4,1002
+900,Esteelauder,esteelauder,0.57,1,1002
+2116,Rockwell Automation,rockwellautomation,0.57,1,1002
+2321,Walt-Disney,waltdisney,1.0,4,1002
+2358,Williams-Sonoma,williamssonoma,0.17,4,1002
+414,Redbull,redbull,0.86,1,1002
+1279,General Electric,generalelectric,0.67,3,1002
+1053,Dick'S Sporting Goods,dickssportinggoods,1.0,5,1002
+2277,General Dynamics,generaldynamics,0.5,2,1002
+2295,Netflix,netflix,1.0,5,1002
+1942,Footlocker,footlocker,0.43,3,1002
+2520,Clorox,clorox,0.57,1,1002
+334,Pepsi,pepsi,0.71,5,1002
+275,Goodrx,goodrx,0.2,2,1002
+944,Thermofisher Scientific,thermofisherscientific,0.0,4,1002
+1967,Sherwin-Williams,sherwinwilliams,0.38,5,1002
+2063,Ebay,ebay,0.75,3,1002
+862,Abbott Laboratories,abbottlaboratories,0.57,4,1002
+1811,Hartford Financial Services,hartfordfinancialservices,0.0,5,1002
+2312,Voya Financial,voyafinancial,0.43,5,1002
+1655,Abbott Laboratories,abbottlaboratories,0.67,4,1002
+804,O'Reilly Automotive,oreillyautomotive,0.43,4,1002
+1476,Adobe,adobe,0.86,3,1002
+1339,Statefarm Insurance,statefarminsurance,0.57,5,1002
+833,Walt-Disney,waltdisney,1.0,4,1002
+1945,Walt-Disney,waltdisney,1.0,4,1002
+71,Dick'S Sporting Goods,dickssportinggoods,0.8,5,1002
+126,Mcdonalds,mcdonalds,1.0,4,1002
+2202,Homedepot,homedepot,0.5,2,1002
+113,Columbia Sportswear,columbiasportswear,0.71,3,1002
+452,Perdue Farms,perduefarms,0.67,4,1002
+2141,Toll Brothers,tollbrothers,0.5,4,1002
+1159,Ulta Beauty,ultabeauty,0.43,2,1002
+1525,O'Reilly Automotive,oreillyautomotive,0.33,4,1002
+467,Tenneco,tenneco,0.0,5,1002
+2260,Dick'S Sporting Goods,dickssportinggoods,0.57,5,1002
+1799,Esteelauder,esteelauder,0.2,1,1002
+1464,Lockheed Martin,lockheedmartin,0.6,4,1002
+18,Pepsi,pepsi,0.67,5,1002
+1402,Walt-Disney,waltdisney,0.57,4,1002
+803,Adobe,adobe,1.0,3,1002
+448,Autozone,autozone,0.57,5,1002
+1304,Newmont,newmont,0.33,2,1002
+438,Revlon,revlon,0.57,5,1002
+2251,Clorox,clorox,0.71,1,1002
+2507,Facebook,facebook,0.86,1,1002
+1774,Keurig Drpepper,keurigdrpepper,0.5,4,1002
+1821,Viacom,viacom,0.86,1,1002
+1874,Ncr,ncr,0.57,1,1002
+2432,Casey'S Generalstores,caseysgeneralstores,0.2,3,1002
+2468,Viacom,viacom,0.4,1,1002
+1006,Bedbath&Beyond,bedbathbeyond,0.71,3,1002
+2087,Walt-Disney,waltdisney,1.0,4,1002
+2711,Sherwin-Williams,sherwinwilliams,0.43,5,1002
+2433,Adobe,adobe,1.0,3,1002
+1859,J,j,0.86,4,1002
+463,Fitbit ,fitbit,1.0,1,1002
+2238,Nov,nov,0.2,2,1002
+1034,Hartford Financial Services,hartfordfinancialservices,0.43,5,1002
+2517,3M,3m,1.0,5,1002
+2113,Nvidia,nvidia,0.71,2,1002
+2287,Costco,costco,0.29,3,1002
+1596,Procter&Gamble,proctergamble,0.43,5,1002
+2196,Fedex,fedex,0.83,1,1002
+981,Cisco Systems,ciscosystems,0.5,4,1002
+817,Abbott Laboratories,abbottlaboratories,0.67,4,1002
+1807,Netflix,netflix,1.0,5,1002
+416,Brooks Running,brooksrunning,0.86,1,1002
+2667,Best Buy,bestbuy,0.33,3,1002
+1940,Clorox,clorox,0.4,1,1002
+2300,Western Digital,westerndigital,0.25,2,1002
+1421,Viacom,viacom,0.67,1,1002
+1914,Ralphlauren,ralphlauren,0.67,2,1002
+1957,Netflix,netflix,1.0,5,1002
+1812,Amazon,amazon,0.83,4,1002
+1348,Albertsons,albertsons,0.5,3,1002
+1584,Prudential Financial,prudentialfinancial,0.14,5,1002
+1507,Dick'S Sporting Goods,dickssportinggoods,0.57,5,1002
+46,Skechers,skechers,0.71,3,1002
+1451,Pacific Life,pacificlife,0.86,1,1002
+2252,Sherwin-Williams,sherwinwilliams,0.14,5,1002
+1065,Netflix,netflix,1.0,5,1002
+1143,Republic Services,republicservices,0.67,3,1002
+1946,Apple,apple,1.0,5,1002
+292,Fitbit ,fitbit,1.0,1,1002
+2129,Biglots,biglots,0.29,1,1002
+1438,American Express,americanexpress,0.86,3,1002
+2020,Williams-Sonoma,williamssonoma,0.67,4,1002
+461,Zillow,zillow,0.57,5,1002
+746,Esteelauder,esteelauder,0.71,1,1002
+1457,Adobe,adobe,0.86,3,1002
+2288,Chevron,chevron,0.0,1,1002
+1997,American Express,americanexpress,0.86,3,1002
+2182,Walt-Disney,waltdisney,0.57,4,1002
+1183,Kroger,kroger,0.43,5,1002
+443,Cheetos,cheetos,1.0,2,1002
+1962,Adobe,adobe,1.0,3,1002
+2168,Bedbath&Beyond,bedbathbeyond,0.17,3,1002
+2493,Nvidia,nvidia,0.83,2,1002
+72,Humana,humana,0.4,4,1002
+177,Southwest Airlines,southwestairlines,0.67,3,1002
+949,Lockheed Martin,lockheedmartin,0.33,4,1002
+255,Columbia Sportswear,columbiasportswear,1.0,3,1002
+896,Academy Sports Andoutdoors,academysportsandoutdoors,0.57,4,1002
+2224,Viacom,viacom,0.8,1,1002
+1651,Microsoft,microsoft,0.86,2,1002
+889,Clorox,clorox,0.5,1,1002
+1349,Williams-Sonoma,williamssonoma,0.57,4,1002
+1240,Uber Technologies,ubertechnologies,1.0,1,1002
+464,Fitbit ,fitbit,0.83,1,1002
+1167,3M,3m,0.62,5,1002
+107,Chickfila,chickfila,0.71,3,1002
+268,Marc Jacobs,marcjacobs,0.71,4,1002
+1007,Cummins,cummins,0.57,5,1002
+144,Mcdonalds,mcdonalds,1.0,4,1002
+1728,Wayfair,wayfair,0.71,1,1002
+1084,Arrow Electronics,arrowelectronics,1.0,5,1002
+2541,Dick'S Sporting Goods,dickssportinggoods,0.71,5,1002
+780,Homedepot,homedepot,0.29,2,1002
+223,Gap,gap,1.0,3,1002
+2037,Clorox,clorox,0.2,1,1002
+1326,Mondelez International,mondelezinternational,0.5,3,1002
+1686,Hartford Financial Services,hartfordfinancialservices,0.33,5,1002
+980,American Express,americanexpress,0.5,3,1002
+511,Rolls Royce,rollsroyce,1.0,5,1002
+442,Glossier,glossier,0.4,3,1002
+958,Burlington Stores,burlingtonstores,1.0,4,1002
+2565,Adobe,adobe,1.0,3,1002
+2426,Ulta Beauty,ultabeauty,0.6,2,1002
+2293,Wayfair,wayfair,0.29,1,1002
+1893,Xerox,xerox,0.6,2,1002
+1510,Amazon,amazon,1.0,4,1002
+1256,Netflix,netflix,0.86,5,1002
+1758,Williams-Sonoma,williamssonoma,0.29,4,1002
+1375,Viacom,viacom,0.57,1,1002
+1707,Johnson&Johnson,johnsonjohnson,1.0,3,1002
+149,Louis Vuitton,louisvuitton,0.86,2,1002
+1409,Adobe,adobe,0.8,3,1002
+2536,Costco,costco,0.5,3,1002
+2531,Tractor Supply,tractorsupply,0.43,4,1002
+1873,Union Pacific,unionpacific,0.33,4,1002
+534,Ikea,ikea,1.0,1,1002
+296,Fitbit ,fitbit,0.86,1,1002
+1098,Sprouts Farmersmarket,sproutsfarmersmarket,0.29,1,1002
+129,Ikea,ikea,0.8,1,1002
+56,Jack In The Box,jackinthebox,0.71,2,1002
+532,Fitbit ,fitbit,0.88,1,1002
+2470,Qualcomm,qualcomm,0.6,2,1002
+1166,Square,square,0.29,1,1002
+2255,Uber Technologies,ubertechnologies,0.86,1,1002
+809,Netflix,netflix,1.0,5,1002
+115,Pepsi,pepsi,0.83,5,1002
+2183,O'Reilly Automotive,oreillyautomotive,0.0,4,1002
+2399,Usfoods,usfoods,0.57,4,1002
+225,Mccain,mccain,1.0,1,1002
+2394,Viacom,viacom,0.8,1,1002
+2301,Netflix,netflix,1.0,5,1002
+451,Burberry,burberry,0.67,1,1002
+1875,Amazon,amazon,0.67,4,1002
+1376,Publix Supermarkets,publixsupermarkets,0.0,2,1002
+1710,Hormel Foods,hormelfoods,0.2,2,1002
+2450,Sherwin-Williams,sherwinwilliams,0.8,5,1002
+785,Ulta Beauty,ultabeauty,1.0,2,1002
+2591,Nvidia,nvidia,0.83,2,1002
+733,Mondelez International,mondelezinternational,0.5,3,1002
+1609,Adobe,adobe,0.57,3,1002
+1587,Homedepot,homedepot,0.67,2,1002
+1486,Apple,apple,1.0,5,1002
+2013,Advance Autoparts,advanceautoparts,0.29,5,1002
+401,Casio,casio,0.71,5,1002
+2131,Keurig Drpepper,keurigdrpepper,0.33,4,1002
+488,Mercedes Benz,mercedesbenz,1.0,1,1002
+359,Tesla,tesla,1.0,2,1002
+2430,Ford Motor Company,fordmotorcompany,0.71,3,1002
+1685,Walt-Disney,waltdisney,0.83,4,1002
+1503,Dick'S Sporting Goods,dickssportinggoods,0.67,5,1002
+200,Frito Lay,fritolay,1.0,5,1002
+2385,Xerox,xerox,0.67,2,1002
+1961,Clorox,clorox,0.71,1,1002
+1237,Esteelauder,esteelauder,0.0,1,1002
+1904,Ralphlauren,ralphlauren,0.57,2,1002
+1779,Thermofisher Scientific,thermofisherscientific,0.29,4,1002
+11,Ferrero,ferrero,0.83,3,1002
+1526,O'Reilly Automotive,oreillyautomotive,0.43,4,1002
+1533,Netflix,netflix,0.86,5,1002
+1171,Ulta Beauty,ultabeauty,0.43,2,1002
+963,Adobe,adobe,0.83,3,1002
+415,Sap Concur,sapconcur,0.14,2,1002
+1872,Colgate-Palmolive,colgatepalmolive,0.86,5,1002
+2619,Esteelauder,esteelauder,0.33,1,1002
+884,Ford Motor Company,fordmotorcompany,1.0,3,1002
+233,Redbull,redbull,1.0,1,1002
+2524,Walt-Disney,waltdisney,0.43,4,1002
+790,Dick'S Sporting Goods,dickssportinggoods,1.0,5,1002
+800,Homedepot,homedepot,0.5,2,1002
+960,Regionsfinancial,regionsfinancial,0.14,2,1002
+212,Audi,audi,0.83,1,1002
+1800,Walt-Disney,waltdisney,1.0,4,1002
+1949,Best Buy,bestbuy,0.5,3,1002
+1124,Ulta Beauty,ultabeauty,0.57,2,1002
+1038,Ulta Beauty,ultabeauty,0.71,2,1002
+2671,Netflix,netflix,0.86,5,1002
+743,Netflix,netflix,1.0,5,1002
+2337,Best Buy,bestbuy,0.43,3,1002
+118,Giant Eagle,gianteagle,0.33,1,1002
+2004,Apple,apple,0.71,5,1002
+1765,Ulta Beauty,ultabeauty,0.4,2,1002
+1071,Rockwell Automation,rockwellautomation,1.0,1,1002
+1627,Toll Brothers,tollbrothers,0.57,4,1002
+468,The New York Times,thenewyorktimes,0.67,5,1002
+192,Louis Vuitton,louisvuitton,1.0,2,1002
+1099,Ford Motor Company,fordmotorcompany,0.67,3,1002
+1673,Clorox,clorox,0.83,1,1002
+492,Cheetos,cheetos,0.71,2,1002
+1529,Adobe,adobe,0.71,3,1002
+2453,Viacom,viacom,0.83,1,1002
+2573,Thermofisher Scientific,thermofisherscientific,0.57,4,1002
+891,Academy Sports Andoutdoors,academysportsandoutdoors,0.29,4,1002
+519,Amd,amd,0.86,1,1002
+1100,Walt-Disney,waltdisney,0.86,4,1002
+1466,Netflix,netflix,1.0,5,1002
+2077,Costco,costco,0.67,3,1002
+1880,Carmax,carmax,1.0,3,1002
+1258,Netflix,netflix,0.0,5,1002
+2457,Carmax,carmax,0.5,3,1002
+1614,Facebook,facebook,0.83,1,1002
+742,General Electric,generalelectric,1.0,3,1002
+2066,Footlocker,footlocker,0.6,3,1002
+1226,Pg&E,pge,0.29,3,1002
+1629,Viacom,viacom,0.75,1,1002
+844,Ulta Beauty,ultabeauty,0.83,2,1002
+1994,Statefarm Insurance,statefarminsurance,0.14,5,1002
+1462,Toll Brothers,tollbrothers,0.71,4,1002
+109,Mastercard,mastercard,0.83,4,1002
+82,Solarcity,solarcity,1.0,4,1002
+30,Mac Cosmetics,maccosmetics,1.0,3,1002
+1227,Ulta Beauty,ultabeauty,0.4,2,1002
+73,Rolex,rolex,0.88,2,1002
+932,Adobe,adobe,1.0,3,1002
+111,Ford Motor Company,fordmotorcompany,1.0,3,1002
+2207,Ulta Beauty,ultabeauty,0.83,2,1002
+54,Skechers,skechers,0.86,3,1002
+826,Union Pacific,unionpacific,0.5,4,1002
+920,Viacom,viacom,0.6,1,1002
+2094,Homedepot,homedepot,0.0,2,1002
+2001,Prudential Financial,prudentialfinancial,0.2,5,1002
+1082,Uber Technologies,ubertechnologies,1.0,1,1002
+364,Lays,lays,1.0,1,1002
+2150,Viacom,viacom,0.6,1,1002
+1247,Boeing,boeing,1.0,3,1002
+2050,Dick'S Sporting Goods,dickssportinggoods,0.8,5,1002
+1690,Walt-Disney,waltdisney,0.86,4,1002
+1537,Netflix,netflix,1.0,5,1002
+779,Thermofisher Scientific,thermofisherscientific,0.0,4,1002
+2486,Ford Motor Company,fordmotorcompany,1.0,3,1002
+2548,Netflix,netflix,0.71,5,1002
+1980,Thermofisher Scientific,thermofisherscientific,0.5,4,1002
+1361,Costco,costco,0.67,3,1002
+1935,Walt-Disney,waltdisney,0.67,4,1002
+413,Heinz,heinz,0.71,5,1002
+1757,Sherwin-Williams,sherwinwilliams,0.0,5,1002
+1008,Cummins,cummins,0.14,5,1002
+1105,Netflix,netflix,1.0,5,1002
+17,Cleveland Clinic,clevelandclinic,0.43,2,1002
+1367,Amazon,amazon,0.6,4,1002
+345,Cleveland Clinic,clevelandclinic,0.6,2,1002
+2535,Exxonmobil,exxonmobil,0.17,4,1002
+773,Ulta Beauty,ultabeauty,0.43,2,1002
+337,Columbia Sportswear,columbiasportswear,0.67,3,1002
+325,Princes Cruises,princescruises,0.71,4,1002
+1910,Williams-Sonoma,williamssonoma,0.57,4,1002
+1594,Walt-Disney,waltdisney,1.0,4,1002
+945,Viacom,viacom,0.43,1,1002
+2,Autozone,autozone,0.43,5,1002
+1432,Netflix,netflix,1.0,5,1002
+1169,O'Reilly Automotive,oreillyautomotive,0.43,4,1002
+523,Adidas,adidas,1.0,5,1002
+304,Sap Concur,sapconcur,0.14,2,1002
+2021,Statefarm Insurance,statefarminsurance,0.6,5,1002
+2147,Keurig Drpepper,keurigdrpepper,0.5,4,1002
+454,Brainly,brainly,0.5,1,1002
+515,Neiman Marcus,neimanmarcus,0.33,4,1002
+1719,Academy Sports Andoutdoors,academysportsandoutdoors,0.0,4,1002
+974,Netflix,netflix,1.0,5,1002
+2106,Netflix,netflix,1.0,5,1002
+392,Tyson Foods,tysonfoods,0.57,5,1002
+1842,Uber Technologies,ubertechnologies,0.83,1,1002
+1324,Casey'S Generalstores,caseysgeneralstores,0.67,3,1002
+482,Burger King,burgerking,0.86,2,1002
+868,Nov,nov,0.0,2,1002
+2355,Ppg,ppg,0.33,4,1002
+2048,Thermofisher Scientific,thermofisherscientific,0.17,4,1002
+2664,Borgwarner,borgwarner,0.29,2,1002
+789,Dick'S Sporting Goods,dickssportinggoods,1.0,5,1002
+1033,Pg&E,pge,0.86,3,1002
+1652,Wellsfargo,wellsfargo,0.67,5,1002
+2572,Bj'S Wholesale Club,bjswholesaleclub,0.17,2,1002
+1668,Lockheed Martin,lockheedmartin,0.0,4,1002
+2181,Adobe,adobe,0.86,3,1002
+2403,Adobe,adobe,1.0,3,1002
+1589,Ralphlauren,ralphlauren,0.43,2,1002
+2395,Adp,adp,0.14,1,1002
+1415,Ebay,ebay,0.8,3,1002
+2449,Wayfair,wayfair,0.4,1,1002
+2364,Thermofisher Scientific,thermofisherscientific,0.14,4,1002
+1520,Viacom,viacom,0.71,1,1002
+507,Redbull,redbull,1.0,1,1002
+496,Bank Of America,bankofamerica,0.86,2,1002
+1553,Owenscorning,owenscorning,0.4,5,1002
+1193,W,w,0.57,1,1002
+2107,Netflix,netflix,0.86,5,1002
+1186,Netflix,netflix,0.83,5,1002
+2215,Nvidia,nvidia,0.83,2,1002
+2233,Ulta Beauty,ultabeauty,0.43,2,1002
+799,Ulta Beauty,ultabeauty,0.57,2,1002
+1763,Pacific Life,pacificlife,1.0,1,1002
+2305,Progressive,progressive,0.17,4,1002
+1708,Autonation,autonation,0.8,1,1002
+1505,Nvidia,nvidia,1.0,2,1002
+1277,Netflix,netflix,0.86,5,1002
+2674,Clorox,clorox,0.29,1,1002
+1585,Activision Blizzard,activisionblizzard,0.71,3,1002
+2085,Sherwin-Williams,sherwinwilliams,0.0,5,1002
+484,Mercedes Benz,mercedesbenz,0.43,1,1002
+2138,Walt-Disney,waltdisney,0.86,4,1002
+222,Boars Head,boarshead,0.5,5,1002
+1970,Walt-Disney,waltdisney,0.67,4,1002
+2643,Viacom,viacom,0.83,1,1002
+1998,Walt-Disney,waltdisney,0.86,4,1002
+1285,Williams-Sonoma,williamssonoma,0.5,4,1002
+1223,Union Pacific,unionpacific,1.0,4,1002
+2353,Aflac,aflac,0.67,3,1002
+1709,Western Digital,westerndigital,0.14,2,1002
+2092,Molsoncoors,molsoncoors,0.14,5,1002
+883,Costco,costco,0.29,3,1002
+1568,Bedbath&Beyond,bedbathbeyond,0.43,3,1002
+922,Uber Technologies,ubertechnologies,1.0,1,1002
+147,Bath & Body Works,bathbodyworks,0.0,2,1002
+234,Paypal,paypal,0.71,1,1002
+765,Academy Sports Andoutdoors,academysportsandoutdoors,0.33,4,1002
+393,Texas Health Care,texashealthcare,0.57,3,1002
+2319,Discover Financial Services,discoverfinancialservices,0.33,5,1002
+1318,Walgreens,walgreens,0.43,4,1002
+2641,W,w,0.0,1,1002
+2095,O'Reilly Automotive,oreillyautomotive,0.29,4,1002
+475,Sofi,sofi,0.33,3,1002
+1058,Netflix,netflix,0.83,5,1002
+2030,W,w,0.2,1,1002
+2663,Nvidia,nvidia,0.57,2,1002
+1814,Nvidia,nvidia,1.0,2,1002
+1352,Davita,davita,0.14,2,1002
+2083,Clorox,clorox,0.5,1,1002
+2340,Cummins,cummins,0.86,5,1002
+2571,Viacom,viacom,1.0,1,1002
+322,Lowes ,lowes,0.2,3,1002
+2220,Allstate,allstate,0.4,1,1002
+524,Oakley,oakley,0.67,5,1002
+1467,Homedepot,homedepot,0.2,2,1002
+90,Rolex,rolex,1.0,2,1002
+1400,Molsoncoors,molsoncoors,0.0,5,1002
+795,Facebook,facebook,0.67,1,1002
+1420,Ford Motor Company,fordmotorcompany,0.83,3,1002
+911,Publix Supermarkets,publixsupermarkets,0.43,2,1002
+1178,Huntington Ingalls,huntingtoningalls,0.2,5,1002
+1737,3M,3m,0.29,5,1002
+2236,Cummins,cummins,0.4,5,1002
+2580,Netflix,netflix,1.0,5,1002
+2102,Boeing,boeing,0.0,3,1002
+1471,Walt-Disney,waltdisney,1.0,4,1002
+1714,Esteelauder,esteelauder,0.29,1,1002
+2544,Netflix,netflix,1.0,5,1002
+1491,Netflix,netflix,1.0,5,1002
+495,The New York Times,thenewyorktimes,0.57,5,1002
+2262,Cisco Systems,ciscosystems,0.8,4,1002
+2460,M&Tbank,mtbank,0.71,1,1002
+2540,Viacom,viacom,1.0,1,1002
+2554,Ebay,ebay,0.67,3,1002
+2434,Viacom,viacom,0.5,1,1002
+504,Humana,humana,0.57,4,1002
+1354,Thermofisher Scientific,thermofisherscientific,0.57,4,1002
+965,Amazon,amazon,0.67,4,1002
+1600,Netflix,netflix,1.0,5,1002
+2498,Toll Brothers,tollbrothers,0.5,4,1002
+347,Redbull,redbull,1.0,1,1002
+248,Pepsi,pepsi,1.0,5,1002
+196,The Body Shop,thebodyshop,0.71,4,1002
+956,Costco,costco,0.57,3,1002
+2614,Cisco Systems,ciscosystems,0.62,4,1002
+986,Graybarelectric,graybarelectric,0.14,5,1002
+1404,Mondelez International,mondelezinternational,0.17,3,1002
+2049,Adobe,adobe,1.0,3,1002
+2330,Esteelauder,esteelauder,0.33,1,1002
+2258,Uber Technologies,ubertechnologies,1.0,1,1002
+2058,At&T,att,0.71,2,1002
+59,Audi,audi,1.0,1,1002
+130,Louis Vuitton,louisvuitton,0.6,2,1002
+1107,At&T,att,0.14,2,1002
+1478,Mondelez International,mondelezinternational,0.0,3,1002
+2344,Homedepot,homedepot,0.33,2,1002
+1844,At&T,att,0.71,2,1002
+2603,Viacom,viacom,0.4,1,1002
+1577,Albertsons,albertsons,0.57,3,1002
+787,Ulta Beauty,ultabeauty,0.43,2,1002
+1051,Netflix,netflix,1.0,5,1002
+386,Casio,casio,0.83,5,1002
+1620,Thermofisher Scientific,thermofisherscientific,0.33,4,1002
+440,Skechers,skechers,0.71,3,1002
+1391,Nvidia,nvidia,0.71,2,1002
+1583,Keurig Drpepper,keurigdrpepper,0.29,4,1002
+491,Prada,prada,0.8,4,1002
+929,Mondelez International,mondelezinternational,0.29,3,1002
+1671,Newyork Life Insurance,newyorklifeinsurance,0.57,3,1002
+344,Fitbit ,fitbit,0.75,1,1002
+1858,Northropgrumman,northropgrumman,0.29,2,1002
+2159,Cisco Systems,ciscosystems,0.67,4,1002
+2231,Aig,aig,0.71,5,1002
+1511,Waste Management,wastemanagement,1.0,2,1002
+92,Chickfila,chickfila,1.0,3,1002
+1239,O'Reilly Automotive,oreillyautomotive,0.71,4,1002
+2118,Costco,costco,0.5,3,1002
+1796,Borgwarner,borgwarner,0.0,2,1002
+2644,Riteaid,riteaid,0.0,2,1002
+2025,Homedepot,homedepot,0.43,2,1002
+2073,Homedepot,homedepot,0.43,2,1002
+1772,Walgreens,walgreens,0.17,4,1002
+2397,Facebook,facebook,0.86,1,1002
+456,Coca Cola,cocacola,0.83,3,1002
+1211,Lockheed Martin,lockheedmartin,0.5,4,1002
+1272,Duke Energy,dukeenergy,0.57,3,1002
+406,Skechers,skechers,0.83,3,1002
+1742,Costco,costco,0.57,3,1002
+1738,Hartford Financial Services,hartfordfinancialservices,0.29,5,1002
+885,Nov,nov,0.33,2,1002
+1473,Uber Technologies,ubertechnologies,0.86,1,1002
+2631,Keurig Drpepper,keurigdrpepper,0.29,4,1002
+371,Chanel,chanel,0.43,4,1002
+2090,Nvidia,nvidia,0.57,2,1002
+2105,Biglots,biglots,0.43,1,1002
+153,Solarcity,solarcity,0.86,4,1002
+1133,Ralphlauren,ralphlauren,0.57,2,1002
+2226,Walt-Disney,waltdisney,0.71,4,1002
+1825,Netflix,netflix,0.67,5,1002
+1472,Footlocker,footlocker,0.43,3,1002
+1918,Best Buy,bestbuy,0.33,3,1002
+1915,Nvidia,nvidia,0.33,2,1002
+2642,Ulta Beauty,ultabeauty,0.33,2,1002
+1664,Adobe,adobe,1.0,3,1002
+441,Paypal,paypal,0.75,1,1002
+953,Abbott Laboratories,abbottlaboratories,1.0,4,1002
+1591,Lockheed Martin,lockheedmartin,0.57,4,1002
+1936,Bedbath&Beyond,bedbathbeyond,0.5,3,1002
+1194,Viacom,viacom,0.57,1,1002
+1280,Netflix,netflix,1.0,5,1002
+1597,Advance Autoparts,advanceautoparts,0.43,5,1002
+293,Solarcity,solarcity,1.0,4,1002
+999,Netapp,netapp,0.33,2,1002
+1210,Netflix,netflix,0.83,5,1002
+1267,Sherwin-Williams,sherwinwilliams,0.71,5,1002
+2128,Netflix,netflix,0.86,5,1002
+1911,T,t,0.29,5,1002
+2042,Sherwin-Williams,sherwinwilliams,0.25,5,1002
+328,Dunkin,dunkin,0.83,5,1002
+1802,Bedbath&Beyond,bedbathbeyond,0.5,3,1002
+2117,Viacom,viacom,0.83,1,1002
+2649,Bedbath&Beyond,bedbathbeyond,0.57,3,1002
+1883,Thermofisher Scientific,thermofisherscientific,0.25,4,1002
+320,Paypal,paypal,0.71,1,1002
+2444,Pg&E,pge,0.25,3,1002
+1126,Dick'S Sporting Goods,dickssportinggoods,0.57,5,1002
+739,Bedbath&Beyond,bedbathbeyond,0.43,3,1002
+1867,Lockheed Martin,lockheedmartin,0.43,4,1002
+754,Capitalone,capitalone,0.43,3,1002
+2299,Sherwin-Williams,sherwinwilliams,0.67,5,1002
+547,The Body Shop,thebodyshop,0.5,4,1002
+226,Khadi,khadi,0.86,3,1002
+120,Pepsi,pepsi,0.86,5,1002
+2178,Best Buy,bestbuy,0.29,3,1002
+1963,Sherwin-Williams,sherwinwilliams,0.57,5,1002
+1660,Netflix,netflix,1.0,5,1002
+146,Carrabbas Italian Grill,carrabbasitaliangrill,0.67,2,1002
+1110,Burlington Stores,burlingtonstores,1.0,4,1002
+1119,Sherwin-Williams,sherwinwilliams,0.5,5,1002
+1752,Union Pacific,unionpacific,0.57,4,1002
+315,Rolex,rolex,0.71,2,1002
+1921,Ford Motor Company,fordmotorcompany,0.6,3,1002
+202,The New York Times,thenewyorktimes,0.67,5,1002
+189,Gucci,gucci,1.0,1,1002
+2362,Microsoft,microsoft,0.71,2,1002
+851,Netflix,netflix,1.0,5,1002
+125,Goodrx,goodrx,0.43,2,1002
+880,Nov,nov,0.17,2,1002
+2489,Airproducts&Chemicals,airproductschemicals,0.17,4,1002
+2043,Dick'S Sporting Goods,dickssportinggoods,0.67,5,1002
+2054,Netflix,netflix,1.0,5,1002
+1290,Sherwin-Williams,sherwinwilliams,0.17,5,1002
+801,Stryker,stryker,0.57,1,1002
+736,Ulta Beauty,ultabeauty,0.83,2,1002
+2225,Netflix,netflix,1.0,5,1002
+1443,Amazon,amazon,0.67,4,1002
+478,Louis Vuitton,louisvuitton,1.0,2,1002
+1046,Amazon,amazon,0.5,4,1002
+15,Ford Motor Company,fordmotorcompany,1.0,3,1002
+818,Uber Technologies,ubertechnologies,1.0,1,1002
+210,Kohl'S,kohls,1.0,2,1002
+266,Goodrx,goodrx,0.43,2,1002
+1926,Homedepot,homedepot,0.14,2,1002
+1270,Clorox,clorox,0.71,1,1002
+979,Dominion Energy,dominionenergy,0.29,2,1002
+1974,Viacom,viacom,0.33,1,1002
+906,Netflix,netflix,1.0,5,1002
+1894,Advance Autoparts,advanceautoparts,0.29,5,1002
+14,Target,target,0.17,3,1002
+1125,Apple,apple,1.0,5,1002
+1243,O'Reilly Automotive,oreillyautomotive,0.29,4,1002
+1608,Microsoft,microsoft,0.57,2,1002
+383,Princes Cruises,princescruises,0.57,4,1002
+1370,Ralphlauren,ralphlauren,0.33,2,1002
+19,Glossier,glossier,0.2,3,1002
+828,Toll Brothers,tollbrothers,0.5,4,1002
+1630,Sherwin-Williams,sherwinwilliams,0.57,5,1002
+1925,Bedbath&Beyond,bedbathbeyond,1.0,3,1002
+2409,Netflix,netflix,0.6,5,1002
+1552,Exxonmobil,exxonmobil,0.14,4,1002
+1357,Uber Technologies,ubertechnologies,0.86,1,1002
+1669,Best Buy,bestbuy,0.29,3,1002
+1689,Rockwell Automation,rockwellautomation,0.43,1,1002
+1506,Boeing,boeing,0.57,3,1002
+934,Cardinalhealth,cardinalhealth,0.5,3,1002
+164,Nvidia,nvidia,0.67,2,1002
+827,Ulta Beauty,ultabeauty,0.14,2,1002
+175,Casio,casio,0.86,5,1002
+1450,Casey'S Generalstores,caseysgeneralstores,0.33,3,1002
+2217,Footlocker,footlocker,0.2,3,1002
+2384,Walt-Disney,waltdisney,0.86,4,1002
+1580,Netflix,netflix,0.83,5,1002
+75,Monster,monster,0.86,3,1002
+183,Giant Eagle,gianteagle,0.5,1,1002
+2512,Uber Technologies,ubertechnologies,0.86,1,1002
+987,Keurig Drpepper,keurigdrpepper,0.4,4,1002
+2204,Ralphlauren,ralphlauren,0.6,2,1002
+2078,Avery Dennison,averydennison,0.2,4,1002
+2662,Mondelez International,mondelezinternational,0.33,3,1002
+1265,Uber Technologies,ubertechnologies,1.0,1,1002
+102,Cadillac,cadillac,0.67,3,1002
+89,Ford Motor Company,fordmotorcompany,1.0,3,1002
+728,Nasdaq,nasdaq,0.86,4,1002
+4,Oakley,oakley,0.17,5,1002
+2429,Sherwin-Williams,sherwinwilliams,0.6,5,1002
+267,Burger King,burgerking,1.0,2,1002
+1152,Clorox,clorox,0.8,1,1002
+1003,Xerox,xerox,0.86,2,1002
+83,Brainly,brainly,0.86,1,1002
+160,Khadi,khadi,0.17,3,1002
+1888,Qualcomm,qualcomm,0.83,2,1002
+955,Netflix,netflix,1.0,5,1002
+545,Louis Vuitton,louisvuitton,0.8,2,1002
+2377,Sherwin-Williams,sherwinwilliams,0.29,5,1002
+814,Cigna,cigna,0.29,2,1002
+1827,American Express,americanexpress,0.86,3,1002
+2153,Uber Technologies,ubertechnologies,0.83,1,1002
+1387,L3Harris Technologies,l3harristechnologies,0.17,5,1002
+411,Neiman Marcus,neimanmarcus,0.0,4,1002
+512,Lexus,lexus,1.0,1,1002
+2281,Viacom,viacom,0.5,1,1002
+1982,Owenscorning,owenscorning,0.0,5,1002
+1599,Walt-Disney,waltdisney,0.6,4,1002
+2492,Costco,costco,0.5,3,1002
+412,Pepsi,pepsi,0.67,5,1002
+737,Ulta Beauty,ultabeauty,1.0,2,1002
+2405,Sherwin-Williams,sherwinwilliams,0.4,5,1002
+7,Sofi,sofi,0.5,3,1002
+2350,Cardinalhealth,cardinalhealth,0.71,3,1002
+79,Louis Vuitton,louisvuitton,1.0,2,1002
+206,Walmart,walmart,0.67,2,1002
+1699,Walt-Disney,waltdisney,1.0,4,1002
+332,Jack In The Box,jackinthebox,1.0,2,1002
+1730,Esteelauder,esteelauder,0.33,1,1002
+1850,United Parcel Service,unitedparcelservice,0.43,5,1002
+819,Energy Transfer,energytransfer,0.4,5,1002
+747,Capitalone,capitalone,0.17,3,1002
+2329,Ulta Beauty,ultabeauty,0.29,2,1002
+1134,Sherwin-Williams,sherwinwilliams,0.4,5,1002
+1649,Ulta Beauty,ultabeauty,0.67,2,1002
+2618,Ralphlauren,ralphlauren,0.86,2,1002
+1127,Albertsons,albertsons,0.5,3,1002
+1189,Cigna,cigna,0.33,2,1002
+157,Goodrx,goodrx,0.67,2,1002
+352,Fitbit ,fitbit,0.57,1,1002
+437,Mac Cosmetics,maccosmetics,0.0,3,1002
+894,Williams-Sonoma,williamssonoma,0.5,4,1002
+1571,Clorox,clorox,0.29,1,1002
+1566,Carmax,carmax,0.5,3,1002
+1335,J,j,0.43,4,1002
+2194,Netflix,netflix,0.67,5,1002
+9,Carrabbas Italian Grill,carrabbasitaliangrill,0.57,2,1002
+988,Footlocker,footlocker,0.43,3,1002
+379,Redbull,redbull,0.67,1,1002
+1830,Esteelauder,esteelauder,0.29,1,1002
+2484,Ralphlauren,ralphlauren,0.29,2,1002
+1222,Usfoods,usfoods,0.29,4,1002
+745,Viacom,viacom,0.67,1,1002
+2310,Exxonmobil,exxonmobil,0.0,4,1002
+2607,Williams-Sonoma,williamssonoma,0.14,4,1002
+1330,Texas Instruments,texasinstruments,0.57,4,1002
+1514,Walgreens,walgreens,0.67,4,1002
+1393,Dick'S Sporting Goods,dickssportinggoods,1.0,5,1002
+1356,Publix Supermarkets,publixsupermarkets,0.57,2,1002
+1560,Mondelez International,mondelezinternational,0.0,3,1002
+1939,Viacom,viacom,0.57,1,1002
+119,Dunkin,dunkin,0.8,5,1002
+1312,Ulta Beauty,ultabeauty,0.86,2,1002
+489,Ikea,ikea,1.0,1,1002
+1546,American Express,americanexpress,0.5,3,1002
+1381,Eastmanchemical,eastmanchemical,0.67,5,1002
+2223,Mondelez International,mondelezinternational,0.14,3,1002
+58,The Coffee Bean & Tea Leaf,thecoffeebeantealeaf,0.67,3,1002
+2023,Pacific Life,pacificlife,0.43,1,1002
+197,Spotify,spotify,0.0,3,1002
+1768,Statefarm Insurance,statefarminsurance,0.67,5,1002
+2298,Netflix,netflix,0.86,5,1002
+305,Redbull,redbull,1.0,1,1002
+2076,Viacom,viacom,0.86,1,1002
+1871,Statefarm Insurance,statefarminsurance,0.33,5,1002
+1820,Casey'S Generalstores,caseysgeneralstores,0.71,3,1002
+143,The Farmer'S Dog,thefarmersdog,1.0,2,1002
+2551,Rockwell Automation,rockwellautomation,0.5,1,1002
+2263,Netflix,netflix,1.0,5,1002
+457,Mastercard,mastercard,1.0,4,1002
+1228,Ulta Beauty,ultabeauty,0.86,2,1002
+1927,Discover Financial Services,discoverfinancialservices,0.0,5,1002
+1722,Viacom,viacom,0.83,1,1002
+2285,Cisco Systems,ciscosystems,0.5,4,1002
+151,Coca Cola,cocacola,0.86,3,1002
+2171,Mondelez International,mondelezinternational,0.33,3,1002
+1453,D,d,0.67,2,1002
+439,Casio,casio,0.67,5,1002
+1557,Nvidia,nvidia,0.5,2,1002
+2250,Fedex,fedex,0.57,1,1002
+540,Zillow,zillow,0.71,5,1002
+2456,Walt-Disney,waltdisney,0.5,4,1002
+1787,Best Buy,bestbuy,0.57,3,1002
+2472,Microsoft,microsoft,1.0,2,1002
+1145,Walt-Disney,waltdisney,0.6,4,1002
+1414,Cmsenergy,cmsenergy,0.29,3,1002
+538,Giant Eagle,gianteagle,0.33,1,1002
+1130,Ulta Beauty,ultabeauty,1.0,2,1002
+1698,At&T,att,0.0,2,1002
+1190,Adobe,adobe,0.83,3,1002
+2454,Netflix,netflix,0.86,5,1002
+1294,Best Buy,bestbuy,1.0,3,1002
+2273,Amazon,amazon,0.8,4,1002
+494,Goodrx,goodrx,0.2,2,1002
+1083,Northropgrumman,northropgrumman,0.67,2,1002
+2144,Salesforce,salesforce,0.5,2,1002
+2327,Union Pacific,unionpacific,0.71,4,1002
+1355,Adobe,adobe,0.57,3,1002
+2518,Davita,davita,0.33,2,1002
+499,Audi,audi,0.8,1,1002
+396,Glossier,glossier,0.75,3,1002
+502,Lays,lays,0.67,1,1002
+1693,Clorox,clorox,0.43,1,1002
+316,Tyson Foods,tysonfoods,1.0,5,1002
+1743,Mondelez International,mondelezinternational,0.0,3,1002
+1892,Walt-Disney,waltdisney,0.71,4,1002
+1040,Netflix,netflix,0.75,5,1002
+2586,Walt-Disney,waltdisney,0.86,4,1002
+159,Wework,wework,0.5,3,1002
+1535,Netflix,netflix,1.0,5,1002
+2029,W,w,0.57,1,1002
+2459,Cisco Systems,ciscosystems,0.67,4,1002
+356,Ferrero,ferrero,1.0,3,1002
+1739,Academy Sports Andoutdoors,academysportsandoutdoors,0.5,4,1002
+1379,Netflix,netflix,0.86,5,1002
+1717,Costco,costco,0.57,3,1002
+258,Louis Vuitton,louisvuitton,0.57,2,1002
+1168,Ulta Beauty,ultabeauty,0.29,2,1002
+1048,Costco,costco,0.29,3,1002
+831,Ulta Beauty,ultabeauty,0.71,2,1002
+2259,Amazon,amazon,0.86,4,1002
+918,Adobe,adobe,0.86,3,1002
+2051,Apple,apple,0.71,5,1002
+2669,Riteaid,riteaid,0.4,2,1002
+2396,Guardian Lifeofamerica,guardianlifeofamerica,0.43,4,1002
+2532,Kroger,kroger,0.67,5,1002
+376,Autozone,autozone,0.4,5,1002
+2706,Ulta Beauty,ultabeauty,0.14,2,1002
+731,Kroger,kroger,0.57,5,1002
+1554,Sherwin-Williams,sherwinwilliams,0.5,5,1002
+1702,Corning,corning,0.5,4,1002
+339,Dunkin,dunkin,0.8,5,1002
+1755,Capitalone,capitalone,0.33,3,1002
+2587,Netflix,netflix,1.0,5,1002
+2176,Thrivent Financial For Lutherans,thriventfinancialforlutherans,0.43,2,1002
+2390,Fifththirdbancorp,fifththirdbancorp,0.17,2,1002
+1255,Ulta Beauty,ultabeauty,0.71,2,1002
+2455,Uber Technologies,ubertechnologies,0.86,1,1002
+2304,Keurig Drpepper,keurigdrpepper,0.0,4,1002
+1536,Viacom,viacom,0.83,1,1002
+816,Viacom,viacom,0.8,1,1002
+458,Lexus,lexus,0.71,1,1002
+2442,Blackrock,blackrock,0.43,1,1002
+2284,Netflix,netflix,0.8,5,1002
+1501,Tenet Healthcare,tenethealthcare,1.0,2,1002
+330,Guess,guess,0.6,2,1002
+2479,Western Digital,westerndigital,0.67,2,1002
+1823,Adobe,adobe,0.71,3,1002
+548,Revlon,revlon,0.5,5,1002
+1929,Netflix,netflix,0.86,5,1002
+1638,Wayfair,wayfair,0.17,1,1002
+33,Fitbit ,fitbit,1.0,1,1002
+941,Carvana,carvana,0.71,2,1002
+1449,American Airlines Group,americanairlinesgroup,0.83,5,1002
+2081,Cisco Systems,ciscosystems,0.57,4,1002
+1283,Adobe,adobe,0.75,3,1002
+1716,Thermofisher Scientific,thermofisherscientific,0.29,4,1002
+252,Baskins And Robins,baskinsandrobins,0.8,2,1002
+1901,Molsoncoors,molsoncoors,0.33,5,1002
+857,Ulta Beauty,ultabeauty,0.43,2,1002
+121,Mac Cosmetics,maccosmetics,0.67,3,1002
+2109,Williams-Sonoma,williamssonoma,0.29,4,1002
+237,Gap,gap,0.67,3,1002
+2052,Walgreens,walgreens,0.67,4,1002
+112,Mccain,mccain,0.83,1,1002
+1522,At&T,att,0.6,2,1002
+2379,Ebay,ebay,0.86,3,1002
+882,Ebay,ebay,0.86,3,1002
+2545,Apple,apple,0.83,5,1002
+8,Mcdonalds,mcdonalds,1.0,4,1002
+865,Microsoft,microsoft,0.57,2,1002
+1,Redbull,redbull,1.0,1,1002
+1271,Wayfair,wayfair,0.71,1,1002
+2701,Cigna,cigna,0.43,2,1002
+1640,Williams-Sonoma,williamssonoma,0.43,4,1002
+841,Sherwin-Williams,sherwinwilliams,0.33,5,1002
+127,Gap,gap,0.43,3,1002
+1504,Adobe,adobe,1.0,3,1002
+373,Fitbit ,fitbit,0.83,1,1002
+1558,At&T,att,0.33,2,1002
+185,Kfc,kfc,0.67,2,1002
+355,The Body Shop,thebodyshop,0.43,4,1002
+2365,Motorola,motorola,0.8,3,1002
+1615,American Airlines Group,americanairlinesgroup,0.71,5,1002
+1141,Ulta Beauty,ultabeauty,0.57,2,1002
+852,Western Digital,westerndigital,0.29,2,1002
+1977,Albertsons,albertsons,0.0,3,1002
+2266,Dick'S Sporting Goods,dickssportinggoods,0.33,5,1002
+1598,Thermofisher Scientific,thermofisherscientific,0.33,4,1002
+1848,Square,square,0.5,1,1002
+218,Amd,amd,0.67,1,1002
+1274,Davita,davita,0.17,2,1002
+914,Uber Technologies,ubertechnologies,0.83,1,1002
+2275,Walt-Disney,waltdisney,0.67,4,1002
+1607,Mondelez International,mondelezinternational,0.5,3,1002
+1131,Dteenergy,dteenergy,0.57,1,1002
+1909,Cigna,cigna,0.0,2,1002
+1851,Homedepot,homedepot,0.71,2,1002
+1431,Cisco Systems,ciscosystems,0.71,4,1002
+855,Advance Autoparts,advanceautoparts,0.56,5,1002
+1214,Dick'S Sporting Goods,dickssportinggoods,0.71,5,1002
+1508,Viacom,viacom,0.67,1,1002
+1824,Dteenergy,dteenergy,0.4,1,1002
+326,Target,target,0.57,3,1002
+224,Dunkin,dunkin,0.83,5,1002
+421,Louis Vuitton,louisvuitton,1.0,2,1002
+766,Amazon,amazon,0.75,4,1002
+190,Burger King,burgerking,0.57,2,1002
+44,Tesla,tesla,1.0,2,1002
+948,Xerox,xerox,0.5,2,1002
+169,Gatorade,gatorade,0.67,1,1002
+1650,Uber Technologies,ubertechnologies,1.0,1,1002
+2579,Viacom,viacom,0.57,1,1002
+905,Corning,corning,0.14,4,1002
+982,Walt-Disney,waltdisney,0.5,4,1002
+2469,Avery Dennison,averydennison,0.4,4,1002
+1026,Duke Energy,dukeenergy,0.67,3,1002
+969,Cigna,cigna,0.43,2,1002
+1221,Ncr,ncr,0.2,1,1002
+848,Costco,costco,0.57,3,1002
+2447,Netflix,netflix,0.8,5,1002
+2370,Airproducts&Chemicals,airproductschemicals,0.4,4,1002
+836,Costco,costco,0.33,3,1002
+410,Humana,humana,0.57,4,1002
+2367,Cigna,cigna,0.43,2,1002
+2169,Costco,costco,0.71,3,1002
+2294,Tractor Supply,tractorsupply,0.5,4,1002
+2012,Homedepot,homedepot,0.43,2,1002
+1160,Facebook,facebook,0.67,1,1002
+2629,Esteelauder,esteelauder,0.14,1,1002
+2705,Walt-Disney,waltdisney,0.8,4,1002
+1377,Entergy,entergy,0.5,2,1002
+2143,Homedepot,homedepot,0.33,2,1002
+1794,Cisco Systems,ciscosystems,1.0,4,1002
+2213,Williams-Sonoma,williamssonoma,0.33,4,1002
+181,Louis Vuitton,louisvuitton,0.8,2,1002
+2091,Western Digital,westerndigital,0.29,2,1002
+1139,Thermofisher Scientific,thermofisherscientific,0.29,4,1002
+1572,Esteelauder,esteelauder,0.67,1,1002
+2177,Amazon,amazon,0.86,4,1002
+2558,Cisco Systems,ciscosystems,0.5,4,1002
+1331,Uber Technologies,ubertechnologies,0.75,1,1002
+43,Lexus,lexus,0.86,1,1002
+2640,Amazon,amazon,0.57,4,1002
+748,Molina Healthcare,molinahealthcare,0.67,3,1002
+1203,Viacom,viacom,0.43,1,1002
+2187,Nvidia,nvidia,1.0,2,1002
+103,Tyson Foods,tysonfoods,0.67,5,1002
+1833,Esteelauder,esteelauder,0.0,1,1002
+1631,Ulta Beauty,ultabeauty,0.5,2,1002
+1439,Bedbath&Beyond,bedbathbeyond,0.83,3,1002
+1319,Williams-Sonoma,williamssonoma,0.29,4,1002
+280,Delta Airlines,deltaairlines,0.57,2,1002
+834,Clorox,clorox,0.14,1,1002
+1864,Colgate-Palmolive,colgatepalmolive,0.83,5,1002
+758,Ncr,ncr,0.29,1,1002
+732,Leidosholdings,leidosholdings,0.43,5,1002
+2323,Globalpartners,globalpartners,0.33,4,1002
+1688,Waste Management,wastemanagement,0.43,2,1002
+2352,Procter&Gamble,proctergamble,0.5,5,1002
+299,Oakley,oakley,0.5,5,1002
+2381,O'Reilly Automotive,oreillyautomotive,0.8,4,1002
+2516,Ford Motor Company,fordmotorcompany,0.71,3,1002
+2098,Netflix,netflix,1.0,5,1002
+2561,Amazon,amazon,1.0,4,1002
+361,Louis Vuitton,louisvuitton,0.86,2,1002
+2569,Viacom,viacom,0.5,1,1002
+838,Esteelauder,esteelauder,0.4,1,1002
+2461,Sprouts Farmersmarket,sproutsfarmersmarket,0.6,1,1002
+450,Frito Lay,fritolay,0.4,5,1002
+730,Walt-Disney,waltdisney,1.0,4,1002
+2074,Clorox,clorox,0.71,1,1002
+481,Redbull,redbull,1.0,1,1002
+722,Esteelauder,esteelauder,0.75,1,1002
+2521,Synchrony Financial,synchronyfinancial,0.4,2,1002
+427,Mac Cosmetics,maccosmetics,1.0,3,1002
+2428,Graybarelectric,graybarelectric,0.14,5,1002
+2000,Kroger,kroger,0.5,5,1002
+2602,Adobe,adobe,0.86,3,1002
+842,Fedex,fedex,0.67,1,1002
+477,Solarcity,solarcity,0.57,4,1002
+2018,Thermofisher Scientific,thermofisherscientific,0.4,4,1002
+917,Netflix,netflix,0.83,5,1002
+135,Autozone,autozone,0.5,5,1002
+397,Burts Bees,burtsbees,0.83,4,1002
+27,Burts Bees,burtsbees,0.67,4,1002
+1114,Texas Instruments,texasinstruments,0.57,4,1002
+1865,At&T,att,0.43,2,1002
+2104,Kimberly-Clark,kimberlyclark,0.17,1,1002
+1691,Western Digital,westerndigital,0.57,2,1002
+1575,Abbott Laboratories,abbottlaboratories,0.4,4,1002
+140,Bath & Body Works,bathbodyworks,0.67,2,1002
+1022,Viacom,viacom,0.0,1,1002
+1733,Williams-Sonoma,williamssonoma,0.33,4,1002
+2040,Mutual Of Omaha,mutualofomaha,0.43,3,1002
+1205,Fedex,fedex,0.67,1,1002
+1382,Biglots,biglots,0.43,1,1002
+2237,Cisco Systems,ciscosystems,1.0,4,1002
+970,Discover Financial Services,discoverfinancialservices,0.0,5,1002
+353,Adidas,adidas,1.0,5,1002
+2036,Biglots,biglots,0.33,1,1002
+1683,Walt-Disney,waltdisney,1.0,4,1002
+1499,Nvidia,nvidia,1.0,2,1002
+2254,W,w,0.33,1,1002
+2248,J,j,0.3,4,1002
+2121,Ulta Beauty,ultabeauty,0.71,2,1002
+1544,Ulta Beauty,ultabeauty,0.57,2,1002
+2360,Albertsons,albertsons,0.5,3,1002
+1703,Netflix,netflix,0.8,5,1002
+3,Sap Concur,sapconcur,1.0,2,1002
+340,Texas Health Care,texashealthcare,0.83,3,1002
+282,Neiman Marcus,neimanmarcus,0.2,4,1002
+363,The Coffee Bean & Tea Leaf,thecoffeebeantealeaf,0.71,3,1002
+1706,Nvidia,nvidia,1.0,2,1002
+2110,Wayfair,wayfair,1.0,1,1002
+1803,Adobe,adobe,0.83,3,1002
+1209,Usfoods,usfoods,0.43,4,1002
+1776,Viacom,viacom,0.67,1,1002
+1249,Allstate,allstate,0.17,1,1002
+2436,Owenscorning,owenscorning,0.4,5,1002
+403,Nescafe,nescafe,0.43,2,1002
+1305,Amazon,amazon,0.67,4,1002
+1365,Salesforce,salesforce,0.57,2,1002
+394,Chickfila,chickfila,0.0,3,1002
+106,Redbull,redbull,1.0,1,1002
+105,Zillow,zillow,0.86,5,1002
+2476,Facebook,facebook,0.86,1,1002
+854,Adobe,adobe,0.57,3,1002
+1024,Bedbath&Beyond,bedbathbeyond,0.57,3,1002
+1613,Walt-Disney,waltdisney,0.67,4,1002
+1917,Becton Dickinson,bectondickinson,0.33,1,1002
+380,Skechers,skechers,1.0,3,1002
+849,Keurig Drpepper,keurigdrpepper,0.33,4,1002
+2315,Publix Supermarkets,publixsupermarkets,0.17,2,1002
+2162,Thermofisher Scientific,thermofisherscientific,0.4,4,1002
+1454,Avery Dennison,averydennison,0.29,4,1002
+1218,Usaa,usaa,0.33,2,1002
+1029,Bedbath&Beyond,bedbathbeyond,0.67,3,1002
+1241,Williams-Sonoma,williamssonoma,0.57,4,1002
+1564,Netflix,netflix,1.0,5,1002
+1592,Progressive,progressive,0.25,4,1002
+91,Lexus,lexus,1.0,1,1002
+864,Kroger,kroger,0.43,5,1002
+333,Rivian,rivian,0.67,1,1002
+1408,Uber Technologies,ubertechnologies,0.86,1,1002
+2218,Wayfair,wayfair,0.0,1,1002
+249,Burts Bees,burtsbees,0.0,4,1002
+959,Netflix,netflix,1.0,5,1002
+535,Prada,prada,0.62,4,1002
+901,Toll Brothers,tollbrothers,0.43,4,1002
+1616,Cardinalhealth,cardinalhealth,0.14,3,1002
+1278,Clorox,clorox,0.5,1,1002
+1604,Dick'S Sporting Goods,dickssportinggoods,0.86,5,1002
+2638,Walt-Disney,waltdisney,0.75,4,1002
+808,Ulta Beauty,ultabeauty,0.38,2,1002
+314,Boars Head,boarshead,0.5,5,1002
+793,O'Reilly Automotive,oreillyautomotive,0.5,4,1002
+810,Allstate,allstate,0.43,1,1002
+1073,Caci International,caciinternational,0.67,4,1002
+2139,Costco,costco,0.83,3,1002
+521,Revlon,revlon,0.83,5,1002
+2488,Viacom,viacom,0.33,1,1002
+1624,General Dynamics,generaldynamics,0.71,2,1002
+1810,Fedex,fedex,0.67,1,1002
+1890,Newyork Life Insurance,newyorklifeinsurance,0.67,3,1002
+145,Jack In The Box,jackinthebox,0.5,2,1002
+1456,Adobe,adobe,0.83,3,1002
+2318,Wayfair,wayfair,1.0,1,1002
+2412,Thermofisher Scientific,thermofisherscientific,0.57,4,1002
+166,Cleveland Clinic,clevelandclinic,0.57,2,1002
+1095,Western Digital,westerndigital,0.33,2,1002
+1665,Activision Blizzard,activisionblizzard,0.67,3,1002
+1922,Costco,costco,0.25,3,1002
+1524,Molina Healthcare,molinahealthcare,0.83,3,1002
+1263,Amazon,amazon,0.71,4,1002
+180,Amd,amd,0.75,1,1002
+1928,Cardinalhealth,cardinalhealth,0.43,3,1002
+2324,Homedepot,homedepot,0.83,2,1002
+1090,Viacom,viacom,0.57,1,1002
+407,Spotify,spotify,1.0,3,1002
+1430,Esteelauder,esteelauder,0.33,1,1002
+2249,At&T,att,0.43,2,1002
+2322,Walt-Disney,waltdisney,0.86,4,1002
+1986,Netflix,netflix,1.0,5,1002
+2119,Dick'S Sporting Goods,dickssportinggoods,1.0,5,1002
+1574,Uber Technologies,ubertechnologies,0.83,1,1002
+1001,Amazon,amazon,1.0,4,1002
+2061,Abbott Laboratories,abbottlaboratories,0.67,4,1002
+1206,Adobe,adobe,0.71,3,1002
+1606,Netflix,netflix,0.8,5,1002
+55,Southwest Airlines,southwestairlines,0.57,3,1002
+2392,Ulta Beauty,ultabeauty,0.57,2,1002
+792,Wayfair,wayfair,1.0,1,1002
+1517,Ibm,ibm,0.6,3,1002
+1301,Fifththirdbancorp,fifththirdbancorp,0.0,2,1002
+2230,Ralphlauren,ralphlauren,0.67,2,1002
+859,Ford Motor Company,fordmotorcompany,1.0,3,1002
+898,Corning,corning,0.29,4,1002
+1154,Northropgrumman,northropgrumman,0.29,2,1002
+1531,Ebay,ebay,0.86,3,1002
+80,Audi,audi,1.0,1,1002
+2316,Netflix,netflix,0.83,5,1002
+48,Frito Lay,fritolay,0.86,5,1002
+751,Wayfair,wayfair,0.8,1,1002
+1374,Esteelauder,esteelauder,0.43,1,1002
+372,Redbull,redbull,0.86,1,1002
+117,Glossier,glossier,0.57,3,1002
+2491,Adobe,adobe,1.0,3,1002
+2041,Netflix,netflix,1.0,5,1002
+1576,Voya Financial,voyafinancial,0.43,5,1002
+1725,Amazon,amazon,0.4,4,1002
+1987,Apple,apple,0.75,5,1002
+165,Amd,amd,0.0,1,1002
+1297,Energy Transfer,energytransfer,0.33,5,1002
+910,Leidosholdings,leidosholdings,0.33,5,1002
+2151,Republic Services,republicservices,0.71,3,1002
+172,Marc Jacobs,marcjacobs,0.2,4,1002
+890,O'Reilly Automotive,oreillyautomotive,0.71,4,1002
+1269,Dollar General,dollargeneral,0.43,1,1002
+2170,Sherwin-Williams,sherwinwilliams,0.33,5,1002
+1440,Costco,costco,0.29,3,1002
+1788,American Express,americanexpress,0.86,3,1002
+797,Clorox,clorox,0.71,1,1002
+1995,Williams-Sonoma,williamssonoma,0.29,4,1002
+1047,Adobe,adobe,1.0,3,1002
+2103,Viacom,viacom,0.0,1,1002
+86,Perdue Farms,perduefarms,0.86,4,1002
+1782,Ford Motor Company,fordmotorcompany,1.0,3,1002
+460,Amd,amd,0.57,1,1002
+2357,Viacom,viacom,0.75,1,1002
+2559,Corning,corning,0.83,4,1002
+1172,American Express,americanexpress,0.71,3,1002
+1741,Walt-Disney,waltdisney,0.67,4,1002
+1567,3M,3m,0.17,5,1002
+487,Kohl'S,kohls,1.0,2,1002
+1900,Northropgrumman,northropgrumman,0.33,2,1002
+2431,Fedex,fedex,0.83,1,1002
+2134,Nvidia,nvidia,0.5,2,1002
+1658,Publix Supermarkets,publixsupermarkets,0.4,2,1002
+1610,Ulta Beauty,ultabeauty,0.5,2,1002
+2592,Cisco Systems,ciscosystems,0.86,4,1002
+156,Fitbit ,fitbit,0.86,1,1002
+154,Chanel,chanel,0.67,4,1002
+1548,Facebook,facebook,0.86,1,1002
+2568,Viacom,viacom,0.57,1,1002
+1877,Thermofisher Scientific,thermofisherscientific,0.0,4,1002
+990,Williams-Sonoma,williamssonoma,0.25,4,1002
+527,Rolls Royce,rollsroyce,1.0,5,1002
+2280,Viacom,viacom,0.38,1,1002
+338,Cheetos,cheetos,0.86,2,1002
+2369,Capitalone,capitalone,0.43,3,1002
+1129,Viacom,viacom,0.8,1,1002
+2553,Paccar,paccar,0.0,2,1002
+2467,At&T,att,0.57,2,1002
+1636,Micron Technology,microntechnology,0.5,3,1002
+1837,Netflix,netflix,1.0,5,1002
+2474,American Express,americanexpress,0.71,3,1002
+1413,Walt-Disney,waltdisney,0.83,4,1002
+1407,Nvidia,nvidia,0.86,2,1002
+1841,Corning,corning,0.71,4,1002
+261,Zillow,zillow,1.0,5,1002
+536,Fitbit ,fitbit,0.86,1,1002
+2594,W,w,0.29,1,1002
+2286,Homedepot,homedepot,0.6,2,1002
+1495,Mondelez International,mondelezinternational,0.57,3,1002
+2635,Viacom,viacom,0.38,1,1002
+1417,Adobe,adobe,1.0,3,1002
+283,Bath & Body Works,bathbodyworks,0.6,2,1002
+2435,Statefarm Insurance,statefarminsurance,0.5,5,1002
+904,Commscope Holding,commscopeholding,0.22,2,1002
+1641,Ford Motor Company,fordmotorcompany,1.0,3,1002
+1136,Netflix,netflix,1.0,5,1002
+1744,Viacom,viacom,0.71,1,1002
+1161,Walt-Disney,waltdisney,0.83,4,1002
+229,Mccain,mccain,0.83,1,1002
+1465,Keurig Drpepper,keurigdrpepper,0.5,4,1002
+382,Redbull,redbull,1.0,1,1002
+1111,Viacom,viacom,0.5,1,1002
+1701,Discover Financial Services,discoverfinancialservices,0.71,5,1002
+398,Brooks Brothers,brooksbrothers,0.75,3,1002
+2655,Wayfair,wayfair,0.43,1,1002
+1002,First Energy,firstenergy,1.0,4,1002
+2093,Wayfair,wayfair,0.83,1,1002
+1368,Ralphlauren,ralphlauren,0.67,2,1002
+2657,Ulta Beauty,ultabeauty,0.0,2,1002
+2577,Walt-Disney,waltdisney,0.8,4,1002
+520,Burberry,burberry,0.0,1,1002
+741,Corning,corning,0.25,4,1002
+2416,Ralphlauren,ralphlauren,0.5,2,1002
+976,Ulta Beauty,ultabeauty,0.4,2,1002
+516,Cadillac,cadillac,0.57,3,1002
+1259,Toll Brothers,tollbrothers,1.0,4,1002
+1140,Ulta Beauty,ultabeauty,0.71,2,1002
+936,Mondelez International,mondelezinternational,0.71,3,1002
+370,Marc Jacobs,marcjacobs,0.5,4,1002
+2656,Aig,aig,0.29,5,1002
+288,Redbull,redbull,1.0,1,1002
+1907,Corning,corning,0.4,4,1002
+1362,Williams-Sonoma,williamssonoma,0.43,4,1002
+1463,Bedbath&Beyond,bedbathbeyond,0.2,3,1002
+279,Casio,casio,1.0,5,1002
+1891,Qualcomm,qualcomm,0.75,2,1002
+163,Kelloggs,kelloggs,1.0,1,1002
+1444,Williams-Sonoma,williamssonoma,0.29,4,1002
+1064,Walt-Disney,waltdisney,1.0,4,1002
+2068,Truist Financial,truistfinancial,0.5,5,1002
+447,Skechers,skechers,1.0,3,1002
+1460,Cisco Systems,ciscosystems,0.5,4,1002
+1539,Walt-Disney,waltdisney,1.0,4,1002
+775,Viacom,viacom,0.57,1,1002
+257,Brooks Brothers,brooksbrothers,0.4,3,1002
+1819,Albertsons,albertsons,0.0,3,1002
+1724,Dick'S Sporting Goods,dickssportinggoods,0.83,5,1002
+2415,Apple,apple,0.86,5,1002
+2297,Wayfair,wayfair,0.4,1,1002
+1292,Walt-Disney,waltdisney,0.86,4,1002
+1474,Costco,costco,0.33,3,1002
+1528,Ebay,ebay,0.83,3,1002
+213,Adidas,adidas,0.86,5,1002
+367,Louis Vuitton,louisvuitton,1.0,2,1002
+84,Brooks Running,brooksrunning,0.33,1,1002
+1559,Xerox,xerox,1.0,2,1002
+909,Carmax,carmax,0.43,3,1002
+2368,Stanley Black&Decker,stanleyblackdecker,1.0,4,1002
+2508,Netflix,netflix,1.0,5,1002
+1770,Costco,costco,0.5,3,1002
+52,Sap Concur,sapconcur,0.43,2,1002
+188,Perdue Farms,perduefarms,1.0,4,1002
+425,Prada,prada,0.83,4,1002
+2185,Netflix,netflix,1.0,5,1002
+349,Target,target,0.43,3,1002
+1795,Walgreens,walgreens,0.14,4,1002
+1395,Ulta Beauty,ultabeauty,0.57,2,1002
+508,Baskins And Robins,baskinsandrobins,0.86,2,1002
+1898,Costco,costco,0.14,3,1002
+26,Chanel,chanel,0.86,4,1002
+311,Chanel,chanel,0.67,4,1002
+365,Cisco Systems,ciscosystems,0.5,4,1002
+1054,Becton Dickinson,bectondickinson,0.14,1,1002
+1682,Ibm,ibm,0.67,3,1002
+786,Ulta Beauty,ultabeauty,0.83,2,1002
+2022,Hartford Financial Services,hartfordfinancialservices,0.0,5,1002
+1639,Sherwin-Williams,sherwinwilliams,0.33,5,1002
+770,Nov,nov,0.43,2,1002
+1156,American Express,americanexpress,0.67,3,1002
+2511,Walt-Disney,waltdisney,0.8,4,1002
+983,Academy Sports Andoutdoors,academysportsandoutdoors,0.86,4,1002
+2311,Facebook,facebook,0.83,1,1002
+2513,Bedbath&Beyond,bedbathbeyond,0.29,3,1002
+2598,Wellsfargo,wellsfargo,0.0,5,1002
+1543,Rockwell Automation,rockwellautomation,0.2,1,1002
+1816,Mondelez International,mondelezinternational,0.5,3,1002
+205,Louis Vuitton,louisvuitton,1.0,2,1002
+1791,Ulta Beauty,ultabeauty,0.57,2,1002
+2440,Netflix,netflix,1.0,5,1002
+1628,Amazon,amazon,0.71,4,1002
+2246,Bedbath&Beyond,bedbathbeyond,0.67,3,1002
+2345,Nvidia,nvidia,0.8,2,1002
+1102,Viacom,viacom,1.0,1,1002
+1780,Esteelauder,esteelauder,0.57,1,1002
+992,Cisco Systems,ciscosystems,0.71,4,1002
+124,Brooks Running,brooksrunning,0.33,1,1002
+2122,Netflix,netflix,1.0,5,1002
+1235,Netflix,netflix,1.0,5,1002
+2566,Adobe,adobe,0.8,3,1002
+821,Dominion Energy,dominionenergy,0.5,2,1002
+1032,Netflix,netflix,1.0,5,1002
+485,Zillow,zillow,1.0,5,1002
+1268,Fifththirdbancorp,fifththirdbancorp,0.33,2,1002
+1908,Biglots,biglots,0.6,1,1002
+1619,Hormel Foods,hormelfoods,0.14,2,1002
+61,Walmart,walmart,1.0,2,1002
+2079,Bj'S Wholesale Club,bjswholesaleclub,0.33,2,1002
+1343,Esteelauder,esteelauder,0.14,1,1002
+2494,Uber Technologies,ubertechnologies,1.0,1,1002
+549,Boars Head,boarshead,1.0,5,1002
+923,Ulta Beauty,ultabeauty,0.43,2,1002
+13,Marc Jacobs,marcjacobs,0.43,4,1002
+926,Progressive,progressive,0.0,4,1002
+1298,Xerox,xerox,0.71,2,1002
+286,Skechers,skechers,0.83,3,1002
+1756,Xerox,xerox,0.75,2,1002
+1287,Netflix,netflix,0.86,5,1002
+1748,Publix Supermarkets,publixsupermarkets,0.0,2,1002
+350,Mcdonalds,mcdonalds,1.0,4,1002
+2270,Molina Healthcare,molinahealthcare,0.33,3,1002
+1303,Adobe,adobe,0.86,3,1002
+2179,Ralphlauren,ralphlauren,0.71,2,1002
+1081,Northropgrumman,northropgrumman,0.33,2,1002
+820,Aig,aig,0.0,5,1002
+1150,Dollar General,dollargeneral,0.5,1,1002
+2334,Costco,costco,0.4,3,1002
+1562,Allstate,allstate,0.17,1,1002
+2462,Ulta Beauty,ultabeauty,0.43,2,1002
+1881,Chevron,chevron,0.57,1,1002
+2149,Bedbath&Beyond,bedbathbeyond,0.14,3,1002
+2590,Xerox,xerox,0.83,2,1002
+2448,Casey'S Generalstores,caseysgeneralstores,0.2,3,1002
+2123,Ulta Beauty,ultabeauty,0.57,2,1002
+1458,Walt-Disney,waltdisney,0.71,4,1002
+2242,Toll Brothers,tollbrothers,0.57,4,1002
+1805,Netflix,netflix,1.0,5,1002
+1561,Costco,costco,0.0,3,1002
+1403,Netflix,netflix,0.83,5,1002
+1411,Netflix,netflix,0.67,5,1002
+2622,Mondelez International,mondelezinternational,0.25,3,1002
+1236,Huntington Ingalls,huntingtoningalls,0.0,5,1002
+772,Walt-Disney,waltdisney,0.71,4,1002
+2388,Northwestern Mutual,northwesternmutual,0.57,2,1002
+67,Lowes ,lowes,0.6,3,1002
+1573,Adobe,adobe,0.83,3,1002
+752,Macy'S,macys,0.14,5,1002
+1981,Usfoods,usfoods,0.71,4,1002
+1436,Costco,costco,0.5,3,1002
+2501,Bj'S Wholesale Club,bjswholesaleclub,0.5,2,1002
+247,Cleveland Clinic,clevelandclinic,0.71,2,1002
+1502,Esteelauder,esteelauder,0.43,1,1002
+1231,Nvidia,nvidia,0.6,2,1002
+16,Paypal,paypal,1.0,1,1002
+879,Sherwin-Williams,sherwinwilliams,0.57,5,1002
+1380,Walt-Disney,waltdisney,0.17,4,1002
+167,Texas Health Care,texashealthcare,1.0,3,1002
+133,Brooks Brothers,brooksbrothers,0.83,3,1002
+2613,Walt-Disney,waltdisney,1.0,4,1002
+2582,Cisco Systems,ciscosystems,0.29,4,1002
+2062,Texas Instruments,texasinstruments,0.6,4,1002
+1834,Bedbath&Beyond,bedbathbeyond,0.4,3,1002
+269,Baskins And Robins,baskinsandrobins,1.0,2,1002
+526,Khadi,khadi,0.67,3,1002
+2401,Riteaid,riteaid,0.43,2,1002
+823,Fastenal,fastenal,0.29,1,1002
+1684,Ulta Beauty,ultabeauty,1.0,2,1002
+1383,Amazon,amazon,0.8,4,1002
+2271,Uber Technologies,ubertechnologies,0.83,1,1002
+1734,Walt-Disney,waltdisney,0.86,4,1002
+2408,Walt-Disney,waltdisney,0.6,4,1002
+1052,Esteelauder,esteelauder,0.56,1,1002
+1325,Bedbath&Beyond,bedbathbeyond,1.0,3,1002
+1333,Dick'S Sporting Goods,dickssportinggoods,0.71,5,1002
+1392,Walgreens,walgreens,0.17,4,1002
+877,Exxonmobil,exxonmobil,0.14,4,1002
+2156,Southwest Airlines,southwestairlines,0.5,3,1002
+1579,Esteelauder,esteelauder,0.5,1,1002
+1220,Bedbath&Beyond,bedbathbeyond,0.2,3,1002
+1009,Amazon,amazon,0.71,4,1002
+822,Netflix,netflix,0.83,5,1002
+1761,Viacom,viacom,0.29,1,1002
+1197,General Mills,generalmills,0.57,4,1002
+544,Carrabbas Italian Grill,carrabbasitaliangrill,0.6,2,1002
+297,Cadillac,cadillac,0.86,3,1002
+943,Viacom,viacom,0.43,1,1002
+1500,Cognizant,cognizant,1.0,4,1002
+1257,Viacom,viacom,1.0,1,1002
+2490,Ulta Beauty,ultabeauty,0.29,2,1002
+2067,Amazon,amazon,0.71,4,1002
+1953,Clorox,clorox,0.86,1,1002
+2034,Apple,apple,0.8,5,1002
+1680,O'Reilly Automotive,oreillyautomotive,0.33,4,1002
+1804,Voya Financial,voyafinancial,0.14,5,1002
+85,Jack In The Box,jackinthebox,0.8,2,1002
+1971,Netflix,netflix,1.0,5,1002
+2282,Walt-Disney,waltdisney,0.71,4,1002
+869,Ralphlauren,ralphlauren,0.5,2,1002
+1899,Apple,apple,1.0,5,1002
+2413,Adobe,adobe,1.0,3,1002
+1657,Williams-Sonoma,williamssonoma,0.8,4,1002
+2342,Apple,apple,1.0,5,1002
+6,Redbull,redbull,0.86,1,1002
+940,Dteenergy,dteenergy,0.29,1,1002
+2180,Walt-Disney,waltdisney,0.57,4,1002
+1538,Ulta Beauty,ultabeauty,0.71,2,1002
+2707,Netflix,netflix,0.6,5,1002
+2445,Adobe,adobe,0.71,3,1002
+1350,Microsoft,microsoft,0.5,2,1002
+327,Cadillac,cadillac,0.33,3,1002
+1080,Fastenal,fastenal,0.17,1,1002
+2283,Walt-Disney,waltdisney,1.0,4,1002
+1643,Graybarelectric,graybarelectric,0.57,5,1002
+1396,Clorox,clorox,0.5,1,1002
+1976,Adobe,adobe,0.8,3,1002
+2478,Farmers Insurance Exchange,farmersinsuranceexchange,0.67,1,1002
+2672,Apple,apple,0.67,5,1002
+1385,Southwest Airlines,southwestairlines,0.33,3,1002
+1808,Netflix,netflix,0.83,5,1002
+2417,Sprouts Farmersmarket,sproutsfarmersmarket,0.0,1,1002
+2031,Adobe,adobe,0.4,3,1002
+388,Gucci,gucci,1.0,1,1002
+408,Frito Lay,fritolay,0.25,5,1002
+1647,Best Buy,bestbuy,0.5,3,1002
+1017,American Express,americanexpress,0.5,3,1002
+1623,Square,square,0.5,1,1002
+2515,Paccar,paccar,0.0,2,1002
+1070,Cisco Systems,ciscosystems,0.71,4,1002
+899,Netflix,netflix,1.0,5,1002
+837,Casey'S Generalstores,caseysgeneralstores,0.57,3,1002
+1868,Allstate,allstate,0.29,1,1002
+193,Gatorade,gatorade,0.71,1,1002
+921,Lockheed Martin,lockheedmartin,0.14,4,1002
+1196,Capitalone,capitalone,0.5,3,1002
+1879,Sherwin-Williams,sherwinwilliams,0.57,5,1002
+497,Brainly,brainly,0.83,1,1002
+2633,Amazon,amazon,1.0,4,1002
+178,Nescafe,nescafe,1.0,2,1002
+2016,Ebay,ebay,0.67,3,1002
+1078,Kimberly-Clark,kimberlyclark,0.57,1,1002
+972,Owenscorning,owenscorning,0.5,5,1002
+1762,Viacom,viacom,0.86,1,1002
+769,Amazon,amazon,1.0,4,1002
+2124,Xpologistics,xpologistics,0.33,3,1002
+285,Carrabbas Italian Grill,carrabbasitaliangrill,0.67,2,1002
+1372,Corning,corning,0.29,4,1002
+1932,Motorola,motorola,0.83,3,1002
+1063,Capitalone,capitalone,0.6,3,1002
+2514,Netflix,netflix,1.0,5,1002
+1207,Toll Brothers,tollbrothers,0.67,4,1002
+287,The Farmer'S Dog,thefarmersdog,1.0,2,1002
+1712,Statefarm Insurance,statefarminsurance,0.14,5,1002
+1996,Adobe,adobe,1.0,3,1002
+1612,Homedepot,homedepot,0.4,2,1002
+1513,Uber Technologies,ubertechnologies,0.83,1,1002
+1487,Commscope Holding,commscopeholding,0.29,2,1002
+1555,Paccar,paccar,0.17,2,1002
+1390,Corteva,corteva,0.33,2,1002
+2014,Clorox,clorox,0.29,1,1002
+1254,Dick'S Sporting Goods,dickssportinggoods,0.43,5,1002
+723,Bedbath&Beyond,bedbathbeyond,0.57,3,1002
+277,Princes Cruises,princescruises,0.71,4,1002
+453,Guess,guess,0.0,2,1002
+1983,Liberty Mutual,libertymutual,0.2,5,1002
+2240,Ralphlauren,ralphlauren,0.29,2,1002
+1736,Macy'S,macys,0.29,5,1002
+2646,Kelloggs,kelloggs,1.0,1,1002
+128,Fitbit ,fitbit,0.75,1,1002
+1028,Dick'S Sporting Goods,dickssportinggoods,0.62,5,1002
+1676,Bedbath&Beyond,bedbathbeyond,0.75,3,1002
+835,Wellsfargo,wellsfargo,0.0,5,1002
+735,Costco,costco,0.67,3,1002
+966,Carmax,carmax,0.6,3,1002
+1470,Viacom,viacom,0.71,1,1002
+777,Walt-Disney,waltdisney,0.83,4,1002
+928,W,w,0.57,1,1002
+1797,Pg&E,pge,0.67,3,1002
+1633,Boeing,boeing,0.71,3,1002
+1729,Union Pacific,unionpacific,0.57,4,1002
+1663,Capitalone,capitalone,0.0,3,1002
+539,Mac Cosmetics,maccosmetics,1.0,3,1002
+529,Casio,casio,0.57,5,1002
+2253,Clorox,clorox,0.14,1,1002
+1115,Walt-Disney,waltdisney,0.86,4,1002
+1251,Northropgrumman,northropgrumman,0.25,2,1002
+1754,American Electric Power,americanelectricpower,0.43,3,1002
+522,Tesla,tesla,0.86,2,1002
+186,Kfc,kfc,0.83,2,1002
+2500,Walt-Disney,waltdisney,1.0,4,1002
+123,Guess,guess,0.29,2,1002
+57,Dunkin,dunkin,0.8,5,1002
+1889,Henryschein,henryschein,0.29,2,1002
+825,Netflix,netflix,0.67,5,1002
+1497,Otis Worldwide,otisworldwide,0.75,4,1002
+231,Burberry,burberry,0.33,1,1002
+104,Neiman Marcus,neimanmarcus,0.5,4,1002
+2611,Ebay,ebay,0.8,3,1002
+2708,Williams-Sonoma,williamssonoma,0.25,4,1002
+750,Wayfair,wayfair,0.38,1,1002
+1306,Ulta Beauty,ultabeauty,0.83,2,1002
+2033,Avery Dennison,averydennison,0.25,4,1002
+2546,Netflix,netflix,0.8,5,1002
+2503,Walt-Disney,waltdisney,0.57,4,1002
+1369,Thermofisher Scientific,thermofisherscientific,0.4,4,1002
+2308,Uber Technologies,ubertechnologies,1.0,1,1002
+1518,3M,3m,0.71,5,1002
+122,Burberry,burberry,0.43,1,1002
+2244,Walt-Disney,waltdisney,0.71,4,1002
+321,Burger King,burgerking,0.83,2,1002
+2636,Walt-Disney,waltdisney,1.0,4,1002
+517,Louis Vuitton,louisvuitton,0.8,2,1002
+1870,Stanley Black&Decker,stanleyblackdecker,0.29,4,1002
+878,Walt-Disney,waltdisney,0.86,4,1002
+404,Fitbit ,fitbit,0.75,1,1002
+2438,Williams-Sonoma,williamssonoma,0.2,4,1002
+957,Ulta Beauty,ultabeauty,0.17,2,1002
+1198,Esteelauder,esteelauder,0.25,1,1002
+462,Burger King,burgerking,0.86,2,1002
+840,Xerox,xerox,0.57,2,1002
+500,Monster,monster,1.0,3,1002
+950,Republic Services,republicservices,0.75,3,1002
+1164,Viacom,viacom,0.75,1,1002
+1496,Dick'S Sporting Goods,dickssportinggoods,0.71,5,1002
+1364,Ulta Beauty,ultabeauty,0.29,2,1002
+1037,Netflix,netflix,0.86,5,1002
+2665,Allstate,allstate,0.43,1,1002
+2314,Viacom,viacom,0.43,1,1002
+510,Khadi,khadi,0.71,3,1002
+12,Skechers,skechers,1.0,3,1002
+1004,Amazon,amazon,0.71,4,1002
+1711,Costco,costco,0.43,3,1002
+912,Statefarm Insurance,statefarminsurance,0.6,5,1002
+1817,Motorola,motorola,0.86,3,1002
+1427,Homedepot,homedepot,0.14,2,1002
+2463,Walt-Disney,waltdisney,1.0,4,1002
+1286,Dick'S Sporting Goods,dickssportinggoods,0.43,5,1002
+2053,Wayfair,wayfair,0.29,1,1002
+1425,Adobe,adobe,0.57,3,1002
+1745,Chevron,chevron,0.71,1,1002
+341,Target,target,0.0,3,1002
+1117,Macy'S,macys,1.0,5,1002
+1104,Lithia Motors,lithiamotors,0.43,2,1002
+996,Sherwin-Williams,sherwinwilliams,0.43,5,1002
+2056,Nvidia,nvidia,1.0,2,1002
+866,Amazon,amazon,0.8,4,1002
+459,Carrabbas Italian Grill,carrabbasitaliangrill,0.6,2,1002
+47,Mccain,mccain,0.86,1,1002
+764,Ulta Beauty,ultabeauty,0.33,2,1002
+1418,Liberty Mutual,libertymutual,0.43,5,1002
+1153,Clorox,clorox,0.43,1,1002
+2624,Uber Technologies,ubertechnologies,1.0,1,1002
+763,Costco,costco,0.8,3,1002
+1230,Adobe,adobe,0.83,3,1002
+2195,Sherwin-Williams,sherwinwilliams,0.0,5,1002
+306,Pepsi,pepsi,1.0,5,1002
+1853,At&T,att,0.43,2,1002
+273,Casio,casio,0.86,5,1002
+217,Bath & Body Works,bathbodyworks,0.67,2,1002
+1527,Southwest Airlines,southwestairlines,0.8,3,1002
+2584,Nvidia,nvidia,0.5,2,1002
+2668,Netflix,netflix,0.83,5,1002
+1919,Advance Autoparts,advanceautoparts,0.57,5,1002
+239,Cadillac,cadillac,1.0,3,1002
+1999,Amazon,amazon,1.0,4,1002
+1515,Pg&E,pge,0.71,3,1002
+952,Costco,costco,0.17,3,1002
+430,Kfc,kfc,1.0,2,1002
+2164,Publix Supermarkets,publixsupermarkets,0.43,2,1002
+108,Frito Lay,fritolay,0.0,5,1002
+2410,Nvidia,nvidia,1.0,2,1002
+1300,At&T,att,0.57,2,1002
+486,Rolls Royce,rollsroyce,0.83,5,1002
+139,The Body Shop,thebodyshop,0.67,4,1002
+1760,Walt-Disney,waltdisney,0.67,4,1002
+2480,Williams-Sonoma,williamssonoma,0.29,4,1002
+1234,Ford Motor Company,fordmotorcompany,1.0,3,1002
+1386,Nvidia,nvidia,0.86,2,1002
+1057,Nvidia,nvidia,0.67,2,1002
+174,The Farmer'S Dog,thefarmersdog,1.0,2,1002
+1066,Adobe,adobe,0.57,3,1002
+1120,Square,square,0.67,1,1002
+1605,Amazon,amazon,0.8,4,1002
+2015,Allstate,allstate,0.43,1,1002
+895,Esteelauder,esteelauder,0.57,1,1002
+2612,Newyork Life Insurance,newyorklifeinsurance,0.29,3,1002
+2588,Ulta Beauty,ultabeauty,0.29,2,1002
+2499,Cummins,cummins,0.57,5,1002
+50,Kelloggs,kelloggs,0.83,1,1002
+2376,Procter&Gamble,proctergamble,0.0,5,1002
+2008,Adobe,adobe,0.6,3,1002
+278,Rivian,rivian,0.67,1,1002
+2658,Lockheed Martin,lockheedmartin,0.17,4,1002
+1485,W,w,0.57,1,1002
+2317,Thermofisher Scientific,thermofisherscientific,0.57,4,1002
+20,Walmart,walmart,1.0,2,1002
+1050,Clorox,clorox,0.5,1,1002
+42,Skechers,skechers,0.57,3,1002
+473,Bath & Body Works,bathbodyworks,1.0,2,1002
+2387,Microsoft,microsoft,1.0,2,1002
+98,Kohl'S,kohls,1.0,2,1002
+1275,Homedepot,homedepot,0.57,2,1002
+1200,At&T,att,0.57,2,1002
+774,Toll Brothers,tollbrothers,0.43,4,1002
+2534,Netflix,netflix,1.0,5,1002
+1705,Netflix,netflix,1.0,5,1002
+138,Texas Health Care,texashealthcare,0.57,3,1002
+215,Pepsi,pepsi,1.0,5,1002
+2201,Viacom,viacom,0.57,1,1002
+390,Cheetos,cheetos,0.86,2,1002
+1336,Best Buy,bestbuy,0.71,3,1002
+424,Gatorade,gatorade,0.71,1,1002
+110,L'Oreal Paris,lorealparis,1.0,5,1002
+36,Redbull,redbull,1.0,1,1002
+1341,Republic Services,republicservices,0.67,3,1002
+1455,Ford Motor Company,fordmotorcompany,0.71,3,1002
+2326,Owenscorning,owenscorning,0.0,5,1002
+1494,Netflix,netflix,1.0,5,1002
+2089,Ralphlauren,ralphlauren,0.83,2,1002
+432,Tesla,tesla,1.0,2,1002
+2097,Homedepot,homedepot,0.44,2,1002
+1551,Lockheed Martin,lockheedmartin,0.71,4,1002
+65,Skechers,skechers,0.86,3,1002
+2160,Quest Diagnostics,questdiagnostics,0.2,4,1002
+400,Bath & Body Works,bathbodyworks,1.0,2,1002
+938,Ulta Beauty,ultabeauty,0.57,2,1002
+993,Academy Sports Andoutdoors,academysportsandoutdoors,1.0,4,1002
+964,Publix Supermarkets,publixsupermarkets,0.17,2,1002
+2135,Lockheed Martin,lockheedmartin,0.14,4,1002
+2483,Netflix,netflix,0.86,5,1002
+1843,Kroger,kroger,0.67,5,1002
+2661,Ralphlauren,ralphlauren,0.67,2,1002
+2373,Costco,costco,0.33,3,1002
+2163,Williams,williams,0.43,5,1002
+2495,Avery Dennison,averydennison,0.0,4,1002
+1445,Xerox,xerox,0.86,2,1002
+270,Chickfila,chickfila,0.25,3,1002
+1634,Netflix,netflix,1.0,5,1002
+2328,Qualcomm,qualcomm,1.0,2,1002
+204,Humana,humana,0.33,4,1002
+2320,Casey'S Generalstores,caseysgeneralstores,0.2,3,1002
+2414,Esteelauder,esteelauder,0.5,1,1002
+1523,Synchrony Financial,synchronyfinancial,0.33,2,1002
+1578,Keurig Drpepper,keurigdrpepper,0.29,4,1002
+985,Sprouts Farmersmarket,sproutsfarmersmarket,0.6,1,1002
+2632,American Express,americanexpress,0.67,3,1002
+1541,Intuit,intuit,0.5,4,1002
+1764,W,w,0.25,1,1002
+1056,Costco,costco,0.4,3,1002
+1337,Adobe,adobe,0.86,3,1002
+1968,Footlocker,footlocker,0.17,3,1002
+2243,Dick'S Sporting Goods,dickssportinggoods,0.71,5,1002
+1675,Nvidia,nvidia,1.0,2,1002
+1695,Square,square,0.43,1,1002
+1215,Ulta Beauty,ultabeauty,0.67,2,1002
+1446,Sherwin-Williams,sherwinwilliams,0.67,5,1002
+1985,Homedepot,homedepot,0.2,2,1002
+729,Ulta Beauty,ultabeauty,1.0,2,1002
+2525,Uber Technologies,ubertechnologies,0.71,1,1002
+243,Rolex,rolex,1.0,2,1002
+173,Glossier,glossier,0.5,3,1002
+782,Sherwin-Williams,sherwinwilliams,0.29,5,1002
+537,Mac Cosmetics,maccosmetics,0.67,3,1002
+40,Skechers,skechers,0.5,3,1002
+219,Cadillac,cadillac,0.29,3,1002
+1093,Ulta Beauty,ultabeauty,0.17,2,1002
+1346,Amazon,amazon,0.86,4,1002
+1884,Nvidia,nvidia,0.67,2,1002
+1182,Viacom,viacom,1.0,1,1002
+961,Nvidia,nvidia,0.86,2,1002
+2108,Sprouts Farmersmarket,sproutsfarmersmarket,0.56,1,1002
+93,Netflix,netflix,0.57,5,1002
+776,Xerox,xerox,0.83,2,1002
+1308,Cummins,cummins,0.43,5,1002
+1480,Kroger,kroger,0.0,5,1002
+874,Dick'S Sporting Goods,dickssportinggoods,0.8,5,1002
+1588,Apple,apple,0.62,5,1002
+324,Lexus,lexus,1.0,1,1002
+41,Amazon,amazon,0.75,4,1002
+1389,Corning,corning,0.57,4,1002
+191,Cadillac,cadillac,1.0,3,1002
+60,Ikea,ikea,0.86,1,1002
+2576,Adobe,adobe,0.8,3,1002
+343,Rolls Royce,rollsroyce,1.0,5,1002
+24,Paypal,paypal,0.86,1,1002
+1406,Walt-Disney,waltdisney,1.0,4,1002
+2473,Exxonmobil,exxonmobil,0.67,4,1002
+1731,Borgwarner,borgwarner,0.8,2,1002
+1276,Liberty Mutual,libertymutual,0.67,5,1002
+930,Cummins,cummins,0.5,5,1002
+2006,Sherwin-Williams,sherwinwilliams,0.33,5,1002
+839,Walt-Disney,waltdisney,0.8,4,1002
+68,Burberry,burberry,0.83,1,1002
+1849,Clorox,clorox,0.29,1,1002
+1398,Xerox,xerox,0.71,2,1002
+1284,Sherwin-Williams,sherwinwilliams,0.57,5,1002
+2082,W,w,0.6,1,1002
+1212,Viacom,viacom,0.4,1,1002
+942,Uber Technologies,ubertechnologies,0.83,1,1002
+1000,Academy Sports Andoutdoors,academysportsandoutdoors,0.6,4,1002
+2005,Cisco Systems,ciscosystems,0.67,4,1002
+2608,Usfoods,usfoods,0.71,4,1002
+1428,At&T,att,0.8,2,1002
+2126,Ulta Beauty,ultabeauty,0.67,2,1002
+1602,Esteelauder,esteelauder,0.4,1,1002
+2505,Albertsons,albertsons,0.2,3,1002
+76,Prada,prada,0.83,4,1002
+2374,Capitalone,capitalone,0.4,3,1002
+794,Academy Sports Andoutdoors,academysportsandoutdoors,0.57,4,1002
+422,Wework,wework,0.43,3,1002
+209,The Coffee Bean & Tea Leaf,thecoffeebeantealeaf,0.5,3,1002
+1155,Toll Brothers,tollbrothers,0.14,4,1002
+2241,Biglots,biglots,0.14,1,1002
+2437,Dick'S Sporting Goods,dickssportinggoods,1.0,5,1002
+1547,Avery Dennison,averydennison,0.0,4,1002
+22,Spotify,spotify,1.0,3,1002
+506,Texas Health Care,texashealthcare,0.57,3,1002
+846,Nvidia,nvidia,0.86,2,1002
+428,Southwest Airlines,southwestairlines,0.71,3,1002
+241,The New York Times,thenewyorktimes,0.57,5,1002
+2264,Cisco Systems,ciscosystems,0.0,4,1002
+1360,American Family Insurance,americanfamilyinsurance,0.71,3,1002
+142,Ferrero,ferrero,1.0,3,1002
+1781,Walt-Disney,waltdisney,1.0,4,1002
+69,Rolex,rolex,1.0,2,1002
+1828,Hormel Foods,hormelfoods,0.2,2,1002
+2191,Netflix,netflix,1.0,5,1002
+2268,Uber Technologies,ubertechnologies,0.75,1,1002
+2609,Lithia Motors,lithiamotors,0.0,2,1002
+1482,Boeing,boeing,0.67,3,1002
+1509,Walt-Disney,waltdisney,0.57,4,1002
+1822,Uber Technologies,ubertechnologies,0.6,1,1002
+32,The Body Shop,thebodyshop,0.86,4,1002
+342,Nescafe,nescafe,0.57,2,1002
+348,Autozone,autozone,0.33,5,1002
+872,Burlington Stores,burlingtonstores,0.33,4,1002
+1142,Macy'S,macys,0.67,5,1002
+1244,Adobe,adobe,0.67,3,1002
+2359,Ulta Beauty,ultabeauty,0.67,2,1002
+2616,Ulta Beauty,ultabeauty,0.5,2,1002
+935,Costco,costco,0.0,3,1002
+1245,Mondelez International,mondelezinternational,0.6,3,1002
+1826,W,w,0.17,1,1002
+997,Walt-Disney,waltdisney,1.0,4,1002
+1863,Union Pacific,unionpacific,0.67,4,1002
+2363,Exxonmobil,exxonmobil,0.6,4,1002
+1036,Stanley Black&Decker,stanleyblackdecker,0.5,4,1002
+1060,Graybarelectric,graybarelectric,0.2,5,1002
+232,Bath & Body Works,bathbodyworks,1.0,2,1002
+1972,Pg&E,pge,0.4,3,1002
+62,Bath & Body Works,bathbodyworks,1.0,2,1002
+1860,Eastmanchemical,eastmanchemical,0.2,5,1002
+2002,Owenscorning,owenscorning,0.14,5,1002
+318,Delta Airlines,deltaairlines,0.43,2,1002
+31,The Farmer'S Dog,thefarmersdog,0.75,2,1002
+1530,Johnson&Johnson,johnsonjohnson,0.83,3,1002
+1049,Costco,costco,0.8,3,1002
+310,Baskins And Robins,baskinsandrobins,0.86,2,1002
+1264,Homedepot,homedepot,1.0,2,1002
+1854,Walt-Disney,waltdisney,1.0,4,1002
+1661,Lockheed Martin,lockheedmartin,0.6,4,1002
+2155,Thermofisher Scientific,thermofisherscientific,0.33,4,1002
+1721,Homedepot,homedepot,0.57,2,1002
+2411,Qualcomm,qualcomm,0.71,2,1002
+1394,Costco,costco,0.4,3,1002
+2347,Esteelauder,esteelauder,0.33,1,1002
+284,Dunkin,dunkin,0.83,5,1002
+870,United Parcel Service,unitedparcelservice,0.57,5,1002
+1603,J,j,0.86,4,1002
+1434,Cisco Systems,ciscosystems,1.0,4,1002
+1461,Sherwin-Williams,sherwinwilliams,0.5,5,1002
+281,Mastercard,mastercard,0.71,4,1002
+2228,Walt-Disney,waltdisney,0.83,4,1002
+1569,Molina Healthcare,molinahealthcare,0.57,3,1002
+168,Bath & Body Works,bathbodyworks,0.5,2,1002
+259,Revlon,revlon,0.29,5,1002
+1735,Dollar General,dollargeneral,0.5,1,1002
+211,Fitbit ,fitbit,1.0,1,1002
+1771,Uber Technologies,ubertechnologies,0.43,1,1002
+2709,Kroger,kroger,0.33,5,1002
+2291,Statefarm Insurance,statefarminsurance,0.33,5,1002
+1784,Western Digital,westerndigital,0.29,2,1002
+1653,Avery Dennison,averydennison,0.5,4,1002
+2523,Viacom,viacom,0.83,1,1002
+2578,Netflix,netflix,0.86,5,1002
+1035,Esteelauder,esteelauder,0.43,1,1002
+2393,Footlocker,footlocker,0.86,3,1002
+550,Skechers,skechers,1.0,3,1002
+2371,Sherwin-Williams,sherwinwilliams,0.75,5,1002
+962,Rockwell Automation,rockwellautomation,0.14,1,1002
+2610,Fedex,fedex,0.86,1,1002
+2581,Adobe,adobe,1.0,3,1002
+1847,Williams-Sonoma,williamssonoma,0.33,4,1002
+2634,Allstate,allstate,0.14,1,1002
+2142,Abbott Laboratories,abbottlaboratories,0.43,4,1002
+1992,At&T,att,0.14,2,1002
+2589,Adobe,adobe,1.0,3,1002
+2659,Walt-Disney,waltdisney,0.67,4,1002
+2702,Advance Autoparts,advanceautoparts,0.67,5,1002
+2593,Ulta Beauty,ultabeauty,0.67,2,1002
+2404,Keurig Drpepper,keurigdrpepper,0.14,4,1002
+1072,Pacific Life,pacificlife,0.8,1,1002
+843,Ulta Beauty,ultabeauty,0.71,2,1002
+476,Wework,wework,0.67,3,1002
+2235,Rockwell Automation,rockwellautomation,0.57,1,1002
+1674,Molsoncoors,molsoncoors,0.33,5,1002
+1521,Costco,costco,0.33,3,1002
+1261,Bedbath&Beyond,bedbathbeyond,0.43,3,1002
+1766,Uber Technologies,ubertechnologies,0.83,1,1002
+70,Coca Cola,cocacola,0.86,3,1002
+455,Gucci,gucci,0.57,1,1002
+1075,Amazon,amazon,0.57,4,1002
+303,Sofi,sofi,0.71,3,1002
+530,Lexus,lexus,0.83,1,1002
+1637,Adobe,adobe,0.86,3,1002
+1025,Ulta Beauty,ultabeauty,0.5,2,1002
+946,Walt-Disney,waltdisney,0.83,4,1002
+2543,Sherwin-Williams,sherwinwilliams,0.57,5,1002
+2026,Netflix,netflix,0.8,5,1002
+1916,Netflix,netflix,0.83,5,1002
+2402,Procter&Gamble,proctergamble,0.14,5,1002
+2660,Nvidia,nvidia,0.71,2,1002
+2028,Sherwin-Williams,sherwinwilliams,0.29,5,1002
+1897,Capitalone,capitalone,0.43,3,1002
+1920,Clorox,clorox,0.43,1,1002
+902,Casey'S Generalstores,caseysgeneralstores,0.43,3,1002
+783,Netflix,netflix,1.0,5,1002
+1626,Nvidia,nvidia,1.0,2,1002
+925,Casey'S Generalstores,caseysgeneralstores,0.71,3,1002
+767,Liberty Mutual,libertymutual,0.5,5,1002
+1965,Commscope Holding,commscopeholding,0.14,2,1002
+1091,Adp,adp,0.43,1,1002
+405,Skechers,skechers,0.86,3,1002
+418,Mccain,mccain,1.0,1,1002
+1146,Synchrony Financial,synchronyfinancial,0.0,2,1002
+1043,Adp,adp,0.4,1,1002
+1593,Statefarm Insurance,statefarminsurance,0.43,5,1002
+2193,Hartford Financial Services,hartfordfinancialservices,0.43,5,1002
+1452,American Express,americanexpress,0.71,3,1002
+781,Walt-Disney,waltdisney,0.83,4,1002
+1681,Apple,apple,0.86,5,1002
+2349,Casey'S Generalstores,caseysgeneralstores,0.57,3,1002
+1941,Esteelauder,esteelauder,0.43,1,1002
+358,Monster,monster,0.86,3,1002
+2673,Pg&E,pge,0.43,3,1002
+2504,Sprouts Farmersmarket,sproutsfarmersmarket,0.17,1,1002
+2100,General Dynamics,generaldynamics,0.33,2,1002
+1759,Costco,costco,1.0,3,1002
+2466,Ralphlauren,ralphlauren,0.5,2,1002

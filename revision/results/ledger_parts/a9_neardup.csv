@@ -1,0 +1,19 @@
+id,value,ci_low,ci_high,population,split,metric,aggregation,seeds,source,script
+A9.neardup.0.98.pairs,14.0,,,all 2181 ads,plain,pairs,CLIP frame similarity (symmetric mean of max) or identical youtube_id,1001-1020,results/near_duplicates.csv,diagnostics.py
+A9.neardup.0.98.cross_brand_pairs,2.0,,,all 2181 ads,plain,cross_brand_pairs,CLIP frame similarity (symmetric mean of max) or identical youtube_id,1001-1020,results/near_duplicates.csv,diagnostics.py
+A9.neardup.0.98.ads_with_cross_fold_duplicate_plain,0.0014672168729940394,,,all 2181 ads,plain,ads_with_cross_fold_duplicate_plain,CLIP frame similarity (symmetric mean of max) or identical youtube_id,1001-1020,results/near_duplicates.csv,diagnostics.py
+A9.neardup.0.98.largest_group_ads,121.0,,,all 2181 ads,plain,largest_group_ads,CLIP frame similarity (symmetric mean of max) or identical youtube_id,1001-1020,results/near_duplicates.csv,diagnostics.py
+A9.neardup.0.95.pairs,16.0,,,all 2181 ads,plain,pairs,CLIP frame similarity (symmetric mean of max) or identical youtube_id,1001-1020,results/near_duplicates.csv,diagnostics.py
+A9.neardup.0.95.cross_brand_pairs,2.0,,,all 2181 ads,plain,cross_brand_pairs,CLIP frame similarity (symmetric mean of max) or identical youtube_id,1001-1020,results/near_duplicates.csv,diagnostics.py
+A9.neardup.0.95.ads_with_cross_fold_duplicate_plain,0.0014672168729940394,,,all 2181 ads,plain,ads_with_cross_fold_duplicate_plain,CLIP frame similarity (symmetric mean of max) or identical youtube_id,1001-1020,results/near_duplicates.csv,diagnostics.py
+A9.neardup.0.95.largest_group_ads,121.0,,,all 2181 ads,plain,largest_group_ads,CLIP frame similarity (symmetric mean of max) or identical youtube_id,1001-1020,results/near_duplicates.csv,diagnostics.py
+A9.neardup.0.9.pairs,25.0,,,all 2181 ads,plain,pairs,CLIP frame similarity (symmetric mean of max) or identical youtube_id,1001-1020,results/near_duplicates.csv,diagnostics.py
+A9.neardup.0.9.cross_brand_pairs,2.0,,,all 2181 ads,plain,cross_brand_pairs,CLIP frame similarity (symmetric mean of max) or identical youtube_id,1001-1020,results/near_duplicates.csv,diagnostics.py
+A9.neardup.0.9.ads_with_cross_fold_duplicate_plain,0.0014672168729940394,,,all 2181 ads,plain,ads_with_cross_fold_duplicate_plain,CLIP frame similarity (symmetric mean of max) or identical youtube_id,1001-1020,results/near_duplicates.csv,diagnostics.py
+A9.neardup.0.9.largest_group_ads,121.0,,,all 2181 ads,plain,largest_group_ads,CLIP frame similarity (symmetric mean of max) or identical youtube_id,1001-1020,results/near_duplicates.csv,diagnostics.py
+A9.dedup95.Visual.pooled,0.3568981580625378,,,all 2181 ads,"plain, near-duplicate groups",Spearman,"pooled, mean over seeds",1001-1020,preds/dedup95,diagnostics.py
+A9.dedup95.Visual.plain_minus_dedup,-0.011080833072487695,-0.01790110053083654,-0.0035005904845312416,all 2181 ads,plain vs grouped-duplicates,Spearman difference,paired brand bootstrap,1001-1020,preds/dedup95,diagnostics.py
+A9.dedup95.Text.pooled,0.30656748303020825,,,all 2181 ads,"plain, near-duplicate groups",Spearman,"pooled, mean over seeds",1001-1020,preds/dedup95,diagnostics.py
+A9.dedup95.Text.plain_minus_dedup,-0.003808642041123911,-0.010539868125935966,0.0026978235880351737,all 2181 ads,plain vs grouped-duplicates,Spearman difference,paired brand bootstrap,1001-1020,preds/dedup95,diagnostics.py
+A9.dedup95.Text+Visual.pooled,0.3630256730334808,,,all 2181 ads,"plain, near-duplicate groups",Spearman,"pooled, mean over seeds",1001-1020,preds/dedup95,diagnostics.py
+A9.dedup95.Text+Visual.plain_minus_dedup,-0.005263461075214193,-0.011658614329518811,0.0010556814414078761,all 2181 ads,plain vs grouped-duplicates,Spearman difference,paired brand bootstrap,1001-1020,preds/dedup95,diagnostics.py

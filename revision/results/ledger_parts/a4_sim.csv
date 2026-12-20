@@ -1,0 +1,30 @@
+id,value,ci_low,ci_high,population,split,metric,aggregation,seeds,source,script
+A5.fit.min_denominator_ge5.kappa,34.82501347172938,23.20752388551015,63.92802118794133,all 2181 ads,none,kappa,marginal ML,,results/hierarchical_fit.csv,psychometrics.py
+A5.fit.min_denominator_ge5.latent_var_within,0.005909427862909318,,,all 2181 ads,none,latent_var_within,marginal ML,,results/hierarchical_fit.csv,psychometrics.py
+A5.fit.min_denominator_ge5.latent_var_between,0.03463212997241175,,,all 2181 ads,none,latent_var_between,marginal ML,,results/hierarchical_fit.csv,psychometrics.py
+A5.fit.min_denominator_ge5.latent_icc,0.8542377703660702,,,all 2181 ads,none,latent_icc,marginal ML,,results/hierarchical_fit.csv,psychometrics.py
+A5.fit.fixed_6.kappa,20.320259449987038,15.320572236039862,28.937375105739967,all 2181 ads,none,kappa,marginal ML,,results/hierarchical_fit.csv,psychometrics.py
+A5.fit.fixed_6.latent_var_within,0.00990814128050342,,,all 2181 ads,none,latent_var_within,marginal ML,,results/hierarchical_fit.csv,psychometrics.py
+A5.fit.fixed_6.latent_var_between,0.034919115535940994,,,all 2181 ads,none,latent_var_between,marginal ML,,results/hierarchical_fit.csv,psychometrics.py
+A5.fit.fixed_6.latent_icc,0.7789706088624918,,,all 2181 ads,none,latent_icc,marginal ML,,results/hierarchical_fit.csv,psychometrics.py
+A5.fit.fixed_7.kappa,9.735197256992109,8.258927828630807,11.637859414322294,all 2181 ads,none,kappa,marginal ML,,results/hierarchical_fit.csv,psychometrics.py
+A5.fit.fixed_7.latent_var_within,0.019302217366145652,,,all 2181 ads,none,latent_var_within,marginal ML,,results/hierarchical_fit.csv,psychometrics.py
+A5.fit.fixed_7.latent_var_between,0.037974163236948744,,,all 2181 ads,none,latent_var_between,marginal ML,,results/hierarchical_fit.csv,psychometrics.py
+A5.fit.fixed_7.latent_icc,0.6629986538447082,,,all 2181 ads,none,latent_icc,marginal ML,,results/hierarchical_fit.csv,psychometrics.py
+A5.fit.fixed_10.kappa,5.944827747425654,5.314357819739455,6.670907651550656,all 2181 ads,none,kappa,marginal ML,,results/hierarchical_fit.csv,psychometrics.py
+A5.fit.fixed_10.latent_var_within,0.029875351822555744,,,all 2181 ads,none,latent_var_within,marginal ML,,results/hierarchical_fit.csv,psychometrics.py
+A5.fit.fixed_10.latent_var_between,0.03801348108118196,,,all 2181 ads,none,latent_var_between,marginal ML,,results/hierarchical_fit.csv,psychometrics.py
+A5.fit.fixed_10.latent_icc,0.5599371716270745,,,all 2181 ads,none,latent_icc,marginal ML,,results/hierarchical_fit.csv,psychometrics.py
+A5.fit.fixed_20.kappa,3.9496749605740495,3.6315113520896394,4.295713487225953,all 2181 ads,none,kappa,marginal ML,,results/hierarchical_fit.csv,psychometrics.py
+A5.fit.fixed_20.latent_var_within,0.04180949131962467,,,all 2181 ads,none,latent_var_within,marginal ML,,results/hierarchical_fit.csv,psychometrics.py
+A5.fit.fixed_20.latent_var_between,0.03841135982175899,,,all 2181 ads,none,latent_var_between,marginal ML,,results/hierarchical_fit.csv,psychometrics.py
+A5.fit.fixed_20.latent_icc,0.47882014806925505,,,all 2181 ads,none,latent_icc,marginal ML,,results/hierarchical_fit.csv,psychometrics.py
+A5.fit.mixed_imputed.kappa,13.535118857803713,11.008272983639007,17.116678337432162,all 2181 ads,none,kappa,marginal ML,,results/hierarchical_fit.csv,psychometrics.py
+A5.fit.mixed_imputed.latent_var_within,0.014371928358660465,,,all 2181 ads,none,latent_var_within,marginal ML,,results/hierarchical_fit.csv,psychometrics.py
+A5.fit.mixed_imputed.latent_var_between,0.03701269865579978,,,all 2181 ads,none,latent_var_between,marginal ML,,results/hierarchical_fit.csv,psychometrics.py
+A5.fit.mixed_imputed.latent_icc,0.7203068467420026,,,all 2181 ads,none,latent_icc,marginal ML,,results/hierarchical_fit.csv,psychometrics.py
+A4.sim.spearman_ceiling_total,0.7722419798374176,0.6622418761253357,0.9511920809745789,all 2181 ads,simulation,"spearman_ceiling_total (value=median, interval=min..max over scenarios)","oracle = latent p, mean of 2000 replicates",,results/ceilings_simulated.csv,psychometrics.py
+A4.sim.pearson_ceiling_total,0.7728571891784668,0.663979172706604,0.9515746831893921,all 2181 ads,simulation,"pearson_ceiling_total (value=median, interval=min..max over scenarios)","oracle = latent p, mean of 2000 replicates",,results/ceilings_simulated.csv,psychometrics.py
+A4.sim.spearman_ceiling_within,0.5224237442016602,0.2970094382762909,0.8719763159751892,all 2181 ads,simulation,"spearman_ceiling_within (value=median, interval=min..max over scenarios)","oracle = latent p, mean of 2000 replicates",,results/ceilings_simulated.csv,psychometrics.py
+A4.sim.pearson_ceiling_within,0.547740638256073,0.31187593936920166,0.9055601954460144,all 2181 ads,simulation,"pearson_ceiling_within (value=median, interval=min..max over scenarios)","oracle = latent p, mean of 2000 replicates",,results/ceilings_simulated.csv,psychometrics.py
+A4.sim.pairwise_oracle_accuracy,0.8120741248130798,0.6813650131225586,0.9931483864784241,all 2181 ads,simulation,"pairwise_oracle_accuracy (value=median, interval=min..max over scenarios)","oracle = latent p, mean of 2000 replicates",,results/ceilings_simulated.csv,psychometrics.py

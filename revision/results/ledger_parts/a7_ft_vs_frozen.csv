@@ -1,0 +1,2 @@
+id,value,ci_low,ci_high,population,split,metric,aggregation,seeds,source,script
+A7.finetune_minus_frozen,0.0016508123769000127,-0.013431049560019491,0.0185270669809005,all 2181 ads,plain,Spearman difference,paired brand bootstrap; p=0.7676,1001-1005,preds/finetune,analyze_models.py
