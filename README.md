@@ -29,6 +29,7 @@ revision/experiments/   all analysis code (common.py holds the shared pipeline)
 revision/results/       result CSVs, LEDGER.md (every cited number), preds/ (out-of-fold predictions, fold column included)
 results/stage3/folds/   stratified fold manifests (sensitivity protocol)
 results/new/            zero-shot industry labels (video_id, industry)
+revision/results/features/  fitted brand-level posteriors of the measurement model (posterior_*.npy, needed by verify_findings.py)
 extract_*.py, scripts/  feature extraction from the videos
 ```
 
